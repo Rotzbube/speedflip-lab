@@ -7,14 +7,17 @@
 - Report actual checks performed, remaining limitations, and changed files.
 
 ## Current site
-- Static GitHub Pages site; index.html currently includes HTML, CSS, JavaScript and translations.
-- Preserve the existing downloadable, self-contained offline HTML experience documented in README.md. If modularizing, keep an equivalent offline build and test both online and offline variants.
+- Static GitHub Pages site. Web markup is in index.html, shared trainer styles and logic are in css/trainer.css, js/translations.js and js/trainer.js. Web-only lab styles, localization, animation and analytics are separate files.
+- offline.html is generated from the marked shared header/trainer markup and the shared CSS/JS by scripts/build-offline.mjs. Never hand-edit the generated file. Run node scripts/build-offline.mjs and node scripts/build-offline.mjs --check after any shared changes; test both variants.
+- The offline file must remain self-contained and trainer-only, with no automatic network requests, analytics, video or 3D assets.
+- Web lab text is currently English/German; other trainer languages fall back to English for lab-specific content. Preserve all ten trainer languages.
 - Preserve controller detection, live stick visualization, speedflip angle/cancel/first-jump analysis, practice modes, settings, statistics and existing translations unless explicitly requested.
 - Keep analytics behavior and privacy controls unchanged unless explicitly requested.
 - Maintain GitHub Pages compatibility with the /speedflip-lab/ subpath and relative asset URLs.
 
 ## Graphics and animation
 - For Octane artwork or 3D assets, use only assets with verified permission for redistribution and record provenance/licensing. Keep large assets separate from authored source where possible, with an appropriate offline packaging strategy.
+- The web-only GLB is hosted at assets/octane.glb. Keep its attribution in assets/octane.LICENSE.md and use same-origin loading. Show a clear loading/error state instead of a substitute car.
 - Preserve working speedflip animation timing and behavior unless the task specifically changes it. Verify the landing is visible before the end of the scroll sequence when working on the scrolling animation.
 - Do not silently substitute a different vehicle or claim that a model has been integrated without verifying its presence and rendering.
 
