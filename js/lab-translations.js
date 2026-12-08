@@ -78,7 +78,8 @@ const LAB_STRINGS = {
     "controllerAria": "Controller illustrating left-stick movements",
     "videoAria": "Speedflip tutorial on YouTube",
     "assetLabel": "3D asset:",
-    "assetShading": "geometry with custom blueprint shading."
+    "assetShading": "geometry with custom blueprint shading.",
+    "webVersionLabel": "Input practice"
   },
   "de": {
     "heroTitle": "Meistere den Speedflip.",
@@ -159,7 +160,8 @@ const LAB_STRINGS = {
     "controllerAria": "Controller mit Bewegungen des linken Sticks",
     "videoAria": "Speedflip-Tutorial auf YouTube",
     "assetLabel": "3D-Modell:",
-    "assetShading": "Geometrie mit eigener Blaupausendarstellung."
+    "assetShading": "Geometrie mit eigener Blaupausendarstellung.",
+    "webVersionLabel": "Eingabetraining"
   },
   "fr": {
     "heroTitle": "Maîtrise le speedflip.",
@@ -240,7 +242,8 @@ const LAB_STRINGS = {
     "controllerAria": "Manette illustrant le stick gauche",
     "videoAria": "Tutoriel speedflip sur YouTube",
     "assetLabel": "Modèle 3D :",
-    "assetShading": "géométrie avec rendu technique personnalisé."
+    "assetShading": "géométrie avec rendu technique personnalisé.",
+    "webVersionLabel": "Entraînement"
   },
   "es": {
     "heroTitle": "Domina el speedflip.",
@@ -321,7 +324,8 @@ const LAB_STRINGS = {
     "controllerAria": "Mando que ilustra el stick izquierdo",
     "videoAria": "Tutorial de speedflip en YouTube",
     "assetLabel": "Modelo 3D:",
-    "assetShading": "geometría con sombreado técnico personalizado."
+    "assetShading": "geometría con sombreado técnico personalizado.",
+    "webVersionLabel": "Práctica"
   },
   "pt-BR": {
     "heroTitle": "Domine o speedflip.",
@@ -402,7 +406,8 @@ const LAB_STRINGS = {
     "controllerAria": "Controle ilustrando o analógico esquerdo",
     "videoAria": "Tutorial de speedflip no YouTube",
     "assetLabel": "Modelo 3D:",
-    "assetShading": "geometria com sombreamento técnico personalizado."
+    "assetShading": "geometria com sombreamento técnico personalizado.",
+    "webVersionLabel": "Treino"
   },
   "it": {
     "heroTitle": "Padroneggia lo speedflip.",
@@ -483,7 +488,8 @@ const LAB_STRINGS = {
     "controllerAria": "Controller che illustra lo stick sinistro",
     "videoAria": "Tutorial speedflip su YouTube",
     "assetLabel": "Modello 3D:",
-    "assetShading": "geometria con ombreggiatura tecnica personalizzata."
+    "assetShading": "geometria con ombreggiatura tecnica personalizzata.",
+    "webVersionLabel": "Allenamento"
   },
   "ar": {
     "heroTitle": "أتقن حركة سبيد فليب.",
@@ -564,7 +570,8 @@ const LAB_STRINGS = {
     "controllerAria": "وحدة تحكم توضح حركة العصا اليسرى",
     "videoAria": "شرح سبيد فليب على يوتيوب",
     "assetLabel": "النموذج ثلاثي الأبعاد:",
-    "assetShading": "هندسة بتظليل مخطط مخصص."
+    "assetShading": "هندسة بتظليل مخطط مخصص.",
+    "webVersionLabel": "تدريب الإدخال"
   },
   "nl": {
     "heroTitle": "Beheers de speedflip.",
@@ -645,7 +652,8 @@ const LAB_STRINGS = {
     "controllerAria": "Controller met bewegingen van de linker stick",
     "videoAria": "Speedfliptutorial op YouTube",
     "assetLabel": "3D-model:",
-    "assetShading": "geometrie met aangepaste blauwdrukweergave."
+    "assetShading": "geometrie met aangepaste blauwdrukweergave.",
+    "webVersionLabel": "Inputtraining"
   },
   "pl": {
     "heroTitle": "Opanuj speedflip.",
@@ -726,7 +734,8 @@ const LAB_STRINGS = {
     "controllerAria": "Kontroler pokazujący ruch lewego drążka",
     "videoAria": "Poradnik speedflipa na YouTube",
     "assetLabel": "Model 3D:",
-    "assetShading": "geometria z niestandardowym cieniowaniem technicznym."
+    "assetShading": "geometria z niestandardowym cieniowaniem technicznym.",
+    "webVersionLabel": "Trening"
   },
   "tr": {
     "heroTitle": "Speedflip hareketinde ustalaş.",
@@ -807,6 +816,7 @@ const LAB_STRINGS = {
     "controllerAria": "Sol çubuk hareketlerini gösteren kontrolcü",
     "videoAria": "YouTube speedflip öğreticisi",
     "assetLabel": "3B model:",
-    "assetShading": "özel teknik çizim gölgelendirmeli geometri."
+    "assetShading": "özel teknik çizim gölgelendirmeli geometri.",
+    "webVersionLabel": "Girdi antrenmanı"
   }
 };
