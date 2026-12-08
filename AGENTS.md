@@ -10,7 +10,7 @@
 - Static GitHub Pages site. Web markup is in index.html, shared trainer styles and logic are in css/trainer.css, js/translations.js and js/trainer.js. Web-only lab styles, localization, animation and analytics are separate files.
 - offline.html is generated from the marked shared header/trainer markup and the shared CSS/JS by scripts/build-offline.mjs. Never hand-edit the generated file. Run node scripts/build-offline.mjs and node scripts/build-offline.mjs --check after any shared changes; test both variants.
 - The offline file must remain self-contained and trainer-only, with no automatic network requests, analytics, video or 3D assets.
-- Web lab text is currently English/German; other trainer languages fall back to English for lab-specific content. Preserve all ten trainer languages.
+- The web learning lab and shared trainer support all ten languages. Preserve all translations and RTL support.
 - Preserve controller detection, live stick visualization, speedflip angle/cancel/first-jump analysis, practice modes, settings, statistics and existing translations unless explicitly requested.
 - Keep analytics behavior and privacy controls unchanged unless explicitly requested.
 - Maintain GitHub Pages compatibility with the /speedflip-lab/ subpath and relative asset URLs.

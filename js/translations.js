@@ -1873,43 +1873,43 @@ for(const [lang,entries] of Object.entries({
 // Analytics availability and voluntary support translations
 for(const [lang,entries] of Object.entries({
   "en": {
-    "Analytics availability": "Analytics loads automatically on the published website. It is not loaded in offline copies. Previously declined analytics remains disabled.",
+    "Analytics availability": "This offline trainer does not load analytics.",
     "Unterstütze das Projekt": "Support voluntarily"
   },
   "de": {
-    "Analytics availability": "Die Besucherstatistik wird auf der veröffentlichten Website automatisch geladen. In Offline-Kopien wird Analytics nicht geladen. Eine zuvor abgelehnte Statistik bleibt deaktiviert.",
+    "Analytics availability": "Dieser Offline-Trainer lädt keine Besucherstatistik.",
     "Unterstütze das Projekt": "Freiwillig unterstützen"
   },
   "fr": {
-    "Analytics availability": "Les statistiques sont chargées automatiquement sur le site publié. Elles ne sont pas chargées dans les copies hors ligne. Un refus antérieur reste respecté.",
+    "Analytics availability": "Cet entraîneur hors ligne ne charge aucune statistique.",
     "Unterstütze das Projekt": "Soutenir volontairement"
   },
   "es": {
-    "Analytics availability": "Las estadísticas se cargan automáticamente en el sitio publicado. No se cargan en las copias sin conexión. Si se rechazaron anteriormente, siguen desactivadas.",
+    "Analytics availability": "Este entrenador sin conexión no carga estadísticas.",
     "Unterstütze das Projekt": "Apoyar voluntariamente"
   },
   "pt-BR": {
-    "Analytics availability": "As estatísticas são carregadas automaticamente no site publicado. Elas não são carregadas nas cópias offline. Uma recusa anterior continua sendo respeitada.",
+    "Analytics availability": "Este treinador offline não carrega estatísticas.",
     "Unterstütze das Projekt": "Apoiar voluntariamente"
   },
   "it": {
-    "Analytics availability": "Le statistiche vengono caricate automaticamente sul sito pubblicato. Non vengono caricate nelle copie offline. Un rifiuto precedente viene rispettato.",
+    "Analytics availability": "Questo allenatore offline non carica statistiche.",
     "Unterstütze das Projekt": "Sostieni volontariamente"
   },
   "ar": {
-    "Analytics availability": "تُحمّل إحصاءات الزيارات تلقائيًا على الموقع المنشور، ولا تُحمّل في النسخ غير المتصلة بالإنترنت. وإذا سبق رفض الإحصاءات، فإنها تظل معطلة.",
+    "Analytics availability": "لا يحمّل هذا المدرب غير المتصل بالإنترنت أي إحصاءات للزيارات.",
     "Unterstütze das Projekt": "ادعم طوعاً"
   },
   "nl": {
-    "Analytics availability": "De bezoekersstatistieken worden automatisch geladen op de gepubliceerde website. In offline kopieën worden ze niet geladen. Een eerdere weigering blijft van kracht.",
+    "Analytics availability": "Deze offline trainer laadt geen bezoekersstatistieken.",
     "Unterstütze das Projekt": "Vrijwillig steunen"
   },
   "pl": {
-    "Analytics availability": "Statystyki odwiedzin są automatycznie ładowane na opublikowanej stronie. Nie są ładowane w kopiach offline. Wcześniejsza odmowa pozostaje w mocy.",
+    "Analytics availability": "Ten trener offline nie ładuje statystyk odwiedzin.",
     "Unterstütze das Projekt": "Wesprzyj dobrowolnie"
   },
   "tr": {
-    "Analytics availability": "Ziyaret istatistikleri yayımlanan web sitesinde otomatik olarak yüklenir. Çevrimdışı kopyalarda yüklenmez. Daha önce reddedilen istatistikler devre dışı kalır.",
+    "Analytics availability": "Bu çevrimdışı eğitmen ziyaret istatistiklerini yüklemez.",
     "Unterstütze das Projekt": "Gönüllü destek ol"
   }
 })) Object.assign(I18N[lang],entries);

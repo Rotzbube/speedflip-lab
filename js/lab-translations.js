@@ -41,14 +41,11 @@ const LAB_STRINGS = {
     "m4t": "Bad landing despite green metrics",
     "m4": "The tool measures input only. Practice air roll, boost and landing in Free Play.",
     "videoTitle": "Watch a speedflip tutorial",
-    "videoPrivacy": "Load the external YouTube player only if you agree to connect to YouTube/Google. Data such as your IP address may be transferred.",
-    "loadVideo": "Load YouTube video",
     "watchYoutube": "Watch original on YouTube ↗",
-    "unloadVideo": "Unload video",
     "pause": "Pause sequence",
     "mirrorRight": "Direction: right",
     "scrollOff": "Scroll sync: off",
-    "privacyVideo": "The optional YouTube video loads only after you select “Load YouTube video”. The embedded player connects to YouTube/Google and may process technical data, including your IP address. See Google’s Privacy Policy for details. External playback is not needed to use the trainer.",
+    "privacyVideo": "The embedded YouTube player loads automatically in enhanced privacy mode (youtube-nocookie.com). Your browser connects to YouTube/Google, which may process technical data such as your IP address, even before playback. See Google’s Privacy Policy for details. The video is not needed to use the trainer.",
     "mechanics": "Mechanics / Learning Lab",
     "blueprint": "Octane / 3D blueprint",
     "diagonal": "Classic diagonal flip",
@@ -79,7 +76,8 @@ const LAB_STRINGS = {
     "videoAria": "Speedflip tutorial on YouTube",
     "assetLabel": "3D asset:",
     "assetShading": "geometry with custom blueprint shading.",
-    "webVersionLabel": "Input practice"
+    "webVersionLabel": "Input practice",
+    "analyticsAvailability": "Analytics is enabled by default on the published website and is not loaded in offline copies."
   },
   "de": {
     "heroTitle": "Meistere den Speedflip.",
@@ -126,11 +124,8 @@ const LAB_STRINGS = {
     "m4t": "Schlechte Landung trotz grüner Werte",
     "m4": "Das Tool misst nur Eingaben. Übe Air Roll, Boost und Landung im freien Training.",
     "videoTitle": "Speedflip-Tutorial ansehen",
-    "videoPrivacy": "Lade den externen YouTube-Player nur, wenn du der Verbindung zu YouTube/Google zustimmst. Daten wie deine IP-Adresse können übertragen werden.",
-    "loadVideo": "YouTube-Video laden",
     "watchYoutube": "Original auf YouTube ansehen ↗",
-    "unloadVideo": "Video entfernen",
-    "privacyVideo": "Das optionale YouTube-Video wird erst nach Auswahl von „YouTube-Video laden“ eingebunden. Der Player verbindet sich mit YouTube/Google und kann technische Daten einschließlich deiner IP-Adresse verarbeiten. Details findest du in Googles Datenschutzerklärung. Für den Trainer ist die Wiedergabe nicht notwendig.",
+    "privacyVideo": "Der eingebettete YouTube-Player wird automatisch im erweiterten Datenschutzmodus (youtube-nocookie.com) geladen. Dein Browser verbindet sich mit YouTube/Google. Dabei können bereits vor der Wiedergabe technische Daten wie deine IP-Adresse verarbeitet werden. Weitere Informationen findest du in Googles Datenschutzerklärung. Das Video ist für das Training nicht erforderlich.",
     "mechanics": "Mechanik / Lernlabor",
     "blueprint": "Octane / 3D-Blaupause",
     "diagonal": "Klassischer diagonaler Flip",
@@ -161,7 +156,8 @@ const LAB_STRINGS = {
     "videoAria": "Speedflip-Tutorial auf YouTube",
     "assetLabel": "3D-Modell:",
     "assetShading": "Geometrie mit eigener Blaupausendarstellung.",
-    "webVersionLabel": "Eingabetraining"
+    "webVersionLabel": "Eingabetraining",
+    "analyticsAvailability": "Die Besucherstatistik ist auf der veröffentlichten Website standardmäßig aktiviert. In der Offline-Version wird sie nicht geladen."
   },
   "fr": {
     "heroTitle": "Maîtrise le speedflip.",
@@ -205,14 +201,11 @@ const LAB_STRINGS = {
     "m4t": "Mauvais atterrissage malgré des valeurs vertes",
     "m4": "L’outil mesure uniquement les entrées. Entraîne l’air roll, le boost et l’atterrissage en jeu libre.",
     "videoTitle": "Voir un tutoriel de speedflip",
-    "videoPrivacy": "Charge le lecteur YouTube uniquement si tu acceptes la connexion à YouTube/Google. Ton adresse IP peut être transmise.",
-    "loadVideo": "Charger la vidéo YouTube",
     "watchYoutube": "Voir sur YouTube ↗",
-    "unloadVideo": "Retirer la vidéo",
     "pause": "Mettre en pause",
     "mirrorRight": "Direction : droite",
     "scrollOff": "Synchronisation du défilement : inactive",
-    "privacyVideo": "La vidéo facultative est chargée uniquement après avoir choisi de la charger. Le lecteur se connecte à YouTube/Google et peut traiter des données techniques, dont ton adresse IP. Consulte la politique de confidentialité de Google. La vidéo n’est pas nécessaire à l’entraînement.",
+    "privacyVideo": "Le lecteur YouTube intégré se charge automatiquement en mode de confidentialité avancé (youtube-nocookie.com). Ton navigateur se connecte à YouTube/Google, qui peut traiter des données techniques, comme ton adresse IP, même avant la lecture. Consulte la politique de confidentialité de Google. La vidéo n’est pas nécessaire à l’entraînement.",
     "mechanics": "Mécanique / Laboratoire",
     "blueprint": "Octane / Plan 3D",
     "diagonal": "Flip diagonal classique",
@@ -243,7 +236,8 @@ const LAB_STRINGS = {
     "videoAria": "Tutoriel speedflip sur YouTube",
     "assetLabel": "Modèle 3D :",
     "assetShading": "géométrie avec rendu technique personnalisé.",
-    "webVersionLabel": "Entraînement"
+    "webVersionLabel": "Entraînement",
+    "analyticsAvailability": "Les statistiques sont activées par défaut sur le site publié et ne sont pas chargées dans les copies hors ligne."
   },
   "es": {
     "heroTitle": "Domina el speedflip.",
@@ -287,14 +281,11 @@ const LAB_STRINGS = {
     "m4t": "Mal aterrizaje pese a métricas verdes",
     "m4": "La herramienta solo mide entradas. Practica air roll, turbo y aterrizaje en juego libre.",
     "videoTitle": "Ver un tutorial de speedflip",
-    "videoPrivacy": "Carga el reproductor externo solo si aceptas conectarte a YouTube/Google. Pueden transferirse datos como tu IP.",
-    "loadVideo": "Cargar vídeo de YouTube",
     "watchYoutube": "Ver original en YouTube ↗",
-    "unloadVideo": "Quitar vídeo",
     "pause": "Pausar secuencia",
     "mirrorRight": "Dirección: derecha",
     "scrollOff": "Sincronización con desplazamiento: inactiva",
-    "privacyVideo": "El vídeo opcional solo se carga cuando eliges cargarlo. El reproductor conecta con YouTube/Google y puede procesar datos técnicos, incluida tu IP. Consulta la política de privacidad de Google. No necesitas el vídeo para entrenar.",
+    "privacyVideo": "El reproductor integrado de YouTube se carga automáticamente en el modo de privacidad mejorada (youtube-nocookie.com). Tu navegador conecta con YouTube/Google, que puede tratar datos técnicos como tu dirección IP incluso antes de reproducir el vídeo. Consulta la política de privacidad de Google. El vídeo no es necesario para entrenar.",
     "mechanics": "Mecánica / Laboratorio",
     "blueprint": "Octane / Plano 3D",
     "diagonal": "Flip diagonal clásico",
@@ -325,7 +316,8 @@ const LAB_STRINGS = {
     "videoAria": "Tutorial de speedflip en YouTube",
     "assetLabel": "Modelo 3D:",
     "assetShading": "geometría con sombreado técnico personalizado.",
-    "webVersionLabel": "Práctica"
+    "webVersionLabel": "Práctica",
+    "analyticsAvailability": "Las estadísticas están activadas por defecto en el sitio publicado y no se cargan en las copias sin conexión."
   },
   "pt-BR": {
     "heroTitle": "Domine o speedflip.",
@@ -369,14 +361,11 @@ const LAB_STRINGS = {
     "m4t": "Aterrissagem ruim apesar de métricas verdes",
     "m4": "A ferramenta mede apenas entradas. Pratique air roll, boost e aterrissagem no treino livre.",
     "videoTitle": "Veja um tutorial de speedflip",
-    "videoPrivacy": "Carregue o player externo apenas se aceitar a conexão com YouTube/Google. Dados como seu IP podem ser transferidos.",
-    "loadVideo": "Carregar vídeo do YouTube",
     "watchYoutube": "Ver original no YouTube ↗",
-    "unloadVideo": "Remover vídeo",
     "pause": "Pausar sequência",
     "mirrorRight": "Direção: direita",
     "scrollOff": "Sincronização de rolagem: desligada",
-    "privacyVideo": "O vídeo opcional só carrega quando você escolhe carregá-lo. O player conecta ao YouTube/Google e pode processar dados técnicos, incluindo seu IP. Consulte a política de privacidade do Google. O vídeo não é necessário para treinar.",
+    "privacyVideo": "O player integrado do YouTube carrega automaticamente no modo de privacidade aprimorada (youtube-nocookie.com). Seu navegador se conecta ao YouTube/Google, que pode processar dados técnicos, como seu IP, mesmo antes da reprodução. Consulte a política de privacidade do Google. O vídeo não é necessário para treinar.",
     "mechanics": "Mecânica / Laboratório",
     "blueprint": "Octane / Planta 3D",
     "diagonal": "Flip diagonal clássico",
@@ -407,7 +396,8 @@ const LAB_STRINGS = {
     "videoAria": "Tutorial de speedflip no YouTube",
     "assetLabel": "Modelo 3D:",
     "assetShading": "geometria com sombreamento técnico personalizado.",
-    "webVersionLabel": "Treino"
+    "webVersionLabel": "Treino",
+    "analyticsAvailability": "As estatísticas são ativadas por padrão no site publicado e não são carregadas nas cópias offline."
   },
   "it": {
     "heroTitle": "Padroneggia lo speedflip.",
@@ -451,14 +441,11 @@ const LAB_STRINGS = {
     "m4t": "Atterraggio errato nonostante valori verdi",
     "m4": "Lo strumento misura solo gli input. Esercitati con air roll, boost e atterraggio in gioco libero.",
     "videoTitle": "Guarda un tutorial sullo speedflip",
-    "videoPrivacy": "Carica il lettore esterno solo se accetti la connessione a YouTube/Google. Dati come il tuo IP possono essere trasferiti.",
-    "loadVideo": "Carica video YouTube",
     "watchYoutube": "Guarda su YouTube ↗",
-    "unloadVideo": "Rimuovi video",
     "pause": "Metti in pausa",
     "mirrorRight": "Direzione: destra",
     "scrollOff": "Sincronizzazione scorrimento: disattivata",
-    "privacyVideo": "Il video facoltativo viene caricato solo quando scegli di caricarlo. Il lettore si collega a YouTube/Google e può trattare dati tecnici, incluso il tuo IP. Consulta l’informativa di Google. Il video non è necessario per allenarsi.",
+    "privacyVideo": "Il lettore YouTube incorporato si carica automaticamente in modalità di privacy avanzata (youtube-nocookie.com). Il browser si collega a YouTube/Google, che può trattare dati tecnici come il tuo indirizzo IP anche prima della riproduzione. Consulta l’informativa di Google. Il video non è necessario per allenarsi.",
     "mechanics": "Meccanica / Laboratorio",
     "blueprint": "Octane / Progetto 3D",
     "diagonal": "Flip diagonale classico",
@@ -489,7 +476,8 @@ const LAB_STRINGS = {
     "videoAria": "Tutorial speedflip su YouTube",
     "assetLabel": "Modello 3D:",
     "assetShading": "geometria con ombreggiatura tecnica personalizzata.",
-    "webVersionLabel": "Allenamento"
+    "webVersionLabel": "Allenamento",
+    "analyticsAvailability": "Le statistiche sono attive per impostazione predefinita sul sito pubblicato e non vengono caricate nelle copie offline."
   },
   "ar": {
     "heroTitle": "أتقن حركة سبيد فليب.",
@@ -533,14 +521,11 @@ const LAB_STRINGS = {
     "m4t": "هبوط سيئ رغم المؤشرات الخضراء",
     "m4": "تقيس الأداة المدخلات فقط. تدرب على الدوران الهوائي والتعزيز والهبوط في اللعب الحر.",
     "videoTitle": "شاهد شرح سبيد فليب",
-    "videoPrivacy": "حمّل مشغل يوتيوب الخارجي فقط إذا وافقت على الاتصال بيوتيوب وغوغل. قد تنقل بيانات مثل عنوان IP الخاص بك.",
-    "loadVideo": "تحميل فيديو يوتيوب",
     "watchYoutube": "شاهد الفيديو الأصلي على يوتيوب ↗",
-    "unloadVideo": "إزالة الفيديو",
     "pause": "إيقاف التسلسل مؤقتاً",
     "mirrorRight": "الاتجاه: يمين",
     "scrollOff": "مزامنة التمرير: متوقفة",
-    "privacyVideo": "لا يتم تحميل الفيديو الاختياري إلا عند اختيار تحميله. يتصل المشغل بيوتيوب وغوغل وقد يعالج بيانات تقنية منها عنوان IP الخاص بك. راجع سياسة خصوصية غوغل. لا يلزم تشغيل الفيديو لاستخدام المدرب.",
+    "privacyVideo": "يتم تحميل مشغل يوتيوب المضمن تلقائياً في وضع الخصوصية المحسّن (youtube-nocookie.com). يتصل متصفحك بيوتيوب وغوغل، وقد تُعالج بيانات تقنية مثل عنوان IP حتى قبل التشغيل. راجع سياسة خصوصية غوغل لمزيد من التفاصيل. الفيديو غير ضروري لاستخدام المدرب.",
     "mechanics": "الميكانيكا / مختبر التعلم",
     "blueprint": "أوكتين / مخطط ثلاثي الأبعاد",
     "diagonal": "الانقلاب القطري التقليدي",
@@ -571,7 +556,8 @@ const LAB_STRINGS = {
     "videoAria": "شرح سبيد فليب على يوتيوب",
     "assetLabel": "النموذج ثلاثي الأبعاد:",
     "assetShading": "هندسة بتظليل مخطط مخصص.",
-    "webVersionLabel": "تدريب الإدخال"
+    "webVersionLabel": "تدريب الإدخال",
+    "analyticsAvailability": "تُفعّل إحصاءات الزيارات افتراضياً على الموقع المنشور، ولا تُحمّل في النسخ غير المتصلة بالإنترنت."
   },
   "nl": {
     "heroTitle": "Beheers de speedflip.",
@@ -615,14 +601,11 @@ const LAB_STRINGS = {
     "m4t": "Slechte landing ondanks groene waarden",
     "m4": "De tool meet alleen invoer. Oefen air roll, boost en landing in Free Play.",
     "videoTitle": "Bekijk een speedfliptutorial",
-    "videoPrivacy": "Laad de externe speler alleen als je instemt met verbinding met YouTube/Google. Gegevens zoals je IP-adres kunnen worden verzonden.",
-    "loadVideo": "YouTube-video laden",
     "watchYoutube": "Bekijk origineel op YouTube ↗",
-    "unloadVideo": "Video verwijderen",
     "pause": "Pauzeer reeks",
     "mirrorRight": "Richting: rechts",
     "scrollOff": "Scrollsynchronisatie: uit",
-    "privacyVideo": "De optionele video wordt pas geladen wanneer je daarvoor kiest. De speler maakt verbinding met YouTube/Google en kan technische gegevens verwerken, waaronder je IP-adres. Zie het privacybeleid van Google. De video is niet nodig voor de trainer.",
+    "privacyVideo": "De ingesloten YouTube-speler wordt automatisch geladen in de privacyverbeterde modus (youtube-nocookie.com). Je browser maakt verbinding met YouTube/Google, dat technische gegevens zoals je IP-adres kan verwerken, zelfs vóór het afspelen. Zie het privacybeleid van Google. De video is niet nodig voor de trainer.",
     "mechanics": "Mechanica / Leerlaboratorium",
     "blueprint": "Octane / 3D-blauwdruk",
     "diagonal": "Klassieke diagonale flip",
@@ -653,7 +636,8 @@ const LAB_STRINGS = {
     "videoAria": "Speedfliptutorial op YouTube",
     "assetLabel": "3D-model:",
     "assetShading": "geometrie met aangepaste blauwdrukweergave.",
-    "webVersionLabel": "Inputtraining"
+    "webVersionLabel": "Inputtraining",
+    "analyticsAvailability": "De bezoekersstatistieken zijn standaard ingeschakeld op de gepubliceerde website en worden niet geladen in offline kopieën."
   },
   "pl": {
     "heroTitle": "Opanuj speedflip.",
@@ -697,14 +681,11 @@ const LAB_STRINGS = {
     "m4t": "Złe lądowanie mimo zielonych wyników",
     "m4": "Narzędzie mierzy tylko wejścia. Ćwicz air roll, boost i lądowanie w trybie swobodnym.",
     "videoTitle": "Obejrzyj poradnik speedflipa",
-    "videoPrivacy": "Załaduj zewnętrzny odtwarzacz tylko za zgodą na połączenie z YouTube/Google. Dane takie jak adres IP mogą zostać przesłane.",
-    "loadVideo": "Załaduj film YouTube",
     "watchYoutube": "Obejrzyj oryginał na YouTube ↗",
-    "unloadVideo": "Usuń film",
     "pause": "Wstrzymaj sekwencję",
     "mirrorRight": "Kierunek: prawo",
     "scrollOff": "Synchronizacja przewijania: wyłączona",
-    "privacyVideo": "Opcjonalny film ładuje się dopiero po wybraniu tej opcji. Odtwarzacz łączy się z YouTube/Google i może przetwarzać dane techniczne, w tym adres IP. Zobacz politykę prywatności Google. Film nie jest potrzebny do treningu.",
+    "privacyVideo": "Osadzony odtwarzacz YouTube ładuje się automatycznie w trybie zwiększonej prywatności (youtube-nocookie.com). Przeglądarka łączy się z YouTube/Google, które może przetwarzać dane techniczne, takie jak adres IP, jeszcze przed odtworzeniem. Szczegóły zawiera polityka prywatności Google. Film nie jest potrzebny do treningu.",
     "mechanics": "Mechanika / Laboratorium",
     "blueprint": "Octane / Schemat 3D",
     "diagonal": "Klasyczny ukośny flip",
@@ -735,7 +716,8 @@ const LAB_STRINGS = {
     "videoAria": "Poradnik speedflipa na YouTube",
     "assetLabel": "Model 3D:",
     "assetShading": "geometria z niestandardowym cieniowaniem technicznym.",
-    "webVersionLabel": "Trening"
+    "webVersionLabel": "Trening",
+    "analyticsAvailability": "Statystyki są domyślnie włączone na opublikowanej stronie i nie są ładowane w kopiach offline."
   },
   "tr": {
     "heroTitle": "Speedflip hareketinde ustalaş.",
@@ -779,14 +761,11 @@ const LAB_STRINGS = {
     "m4t": "Yeşil ölçümlere rağmen kötü iniş",
     "m4": "Araç yalnızca girdileri ölçer. Serbest antrenmanda air roll, boost ve inişi çalış.",
     "videoTitle": "Speedflip öğreticisi izle",
-    "videoPrivacy": "Harici oynatıcıyı yalnızca YouTube/Google bağlantısını kabul edersen yükle. IP adresin gibi veriler aktarılabilir.",
-    "loadVideo": "YouTube videosunu yükle",
     "watchYoutube": "YouTube’da izle ↗",
-    "unloadVideo": "Videoyu kaldır",
     "pause": "Diziyi duraklat",
     "mirrorRight": "Yön: sağ",
     "scrollOff": "Kaydırma eşitlemesi: kapalı",
-    "privacyVideo": "İsteğe bağlı video yalnızca yüklemeyi seçtiğinde yüklenir. Oynatıcı YouTube/Google’a bağlanır ve IP adresin dahil teknik verileri işleyebilir. Google gizlilik politikasına bak. Antrenman için video gerekli değildir.",
+    "privacyVideo": "Gömülü YouTube oynatıcısı gelişmiş gizlilik modunda (youtube-nocookie.com) otomatik yüklenir. Tarayıcın YouTube/Google’a bağlanır; oynatmadan önce bile IP adresin gibi teknik veriler işlenebilir. Ayrıntılar için Google gizlilik politikasına bak. Antrenman için video gerekli değildir.",
     "mechanics": "Mekanik / Öğrenme laboratuvarı",
     "blueprint": "Octane / 3B teknik çizim",
     "diagonal": "Klasik çapraz flip",
@@ -817,6 +796,7 @@ const LAB_STRINGS = {
     "videoAria": "YouTube speedflip öğreticisi",
     "assetLabel": "3B model:",
     "assetShading": "özel teknik çizim gölgelendirmeli geometri.",
-    "webVersionLabel": "Girdi antrenmanı"
+    "webVersionLabel": "Girdi antrenmanı",
+    "analyticsAvailability": "Ziyaret istatistikleri yayımlanan web sitesinde varsayılan olarak etkindir ve çevrimdışı kopyalarda yüklenmez."
   }
 };

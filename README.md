@@ -16,8 +16,8 @@ Master your Rocket League speedflips directly in your browser. No BakkesMod or g
 - Session statistics, input timeline and CSV export
 - Trainer available in 10 languages
 - Web learning lab with an interactive Octane 3D blueprint and speedflip animation, synchronized controller visualization, manual playback, direction selection and scroll control
-- Learning lab available in English and German; other languages use English for lab-specific text
-- Optional YouTube tutorial, loaded only on request
+- Trainer and learning lab available in all 10 languages
+- Embedded YouTube tutorial in enhanced privacy mode (loads automatically; playback starts on request). The player connects to YouTube/Google; see the website’s privacy notice.
 
 ## Offline trainer
 
