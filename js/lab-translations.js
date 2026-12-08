@@ -1,7 +1,9 @@
 const LAB_STRINGS = {
   "en": {
     "heroTitle": "Master the speedflip.",
-    "heroLead": "A free Rocket League speed flip trainer for your second monitor or standalone controller practice. No BakkesMod. No game installation required for input practice.",
+    "heroLead": "A free Rocket League speed flip trainer for your second monitor or standalone controller practice. No BakkesMod. No game installation required for input practice. No need to disable Easy Anti-Cheat (EAC).",
+    "eacQuestion": "Do I need to disable Easy Anti-Cheat (EAC)?",
+    "eacAnswer": "No. Speedflip Lab only reads controller inputs through the browser's Gamepad API. It does not access or modify Rocket League, inject code into the game or require BakkesMod. You can leave EAC enabled. This is not an official Epic Games or Psyonix approval.",
     "startTraining": "Start training ↓",
     "learnSpeedflip": "Learn the speedflip ↓",
     "secondTitle": "Second-screen training",
@@ -77,11 +79,14 @@ const LAB_STRINGS = {
     "assetLabel": "3D asset:",
     "assetShading": "geometry with custom blueprint shading.",
     "webVersionLabel": "Input practice",
+    "githubLink": "View on GitHub",
     "analyticsAvailability": "Analytics is enabled by default on the published website and is not loaded in offline copies."
   },
   "de": {
     "heroTitle": "Meistere den Speedflip.",
-    "heroLead": "Ein kostenloser Rocket-League-Speedflip-Trainer für deinen zweiten Monitor oder eigenständiges Controller-Training. Kein BakkesMod. Für das Eingabetraining ist keine Spielinstallation nötig.",
+    "heroLead": "Ein kostenloser Rocket-League-Speedflip-Trainer für deinen zweiten Monitor oder eigenständiges Controller-Training. Kein BakkesMod. Für das Eingabetraining ist keine Spielinstallation nötig. Easy Anti-Cheat (EAC) muss nicht deaktiviert werden.",
+    "eacQuestion": "Muss ich Easy Anti-Cheat (EAC) deaktivieren?",
+    "eacAnswer": "Nein. Speedflip Lab liest nur Controller-Eingaben über die Gamepad API des Browsers aus. Es greift nicht auf Rocket League zu, verändert das Spiel nicht, injiziert keinen Code und benötigt kein BakkesMod. EAC kann aktiviert bleiben. Dies ist keine offizielle Freigabe durch Epic Games oder Psyonix.",
     "startTraining": "Training starten ↓",
     "learnSpeedflip": "Speedflip lernen ↓",
     "secondTitle": "Training am zweiten Monitor",
@@ -157,11 +162,14 @@ const LAB_STRINGS = {
     "assetLabel": "3D-Modell:",
     "assetShading": "Geometrie mit eigener Blaupausendarstellung.",
     "webVersionLabel": "Eingabetraining",
+    "githubLink": "Auf GitHub ansehen",
     "analyticsAvailability": "Die Besucherstatistik ist auf der veröffentlichten Website standardmäßig aktiviert. In der Offline-Version wird sie nicht geladen."
   },
   "fr": {
     "heroTitle": "Maîtrise le speedflip.",
-    "heroLead": "Un entraîneur gratuit de speedflip Rocket League pour ton deuxième écran ou pour t’entraîner à la manette sans le jeu. Aucun BakkesMod ni installation du jeu nécessaire.",
+    "heroLead": "Un entraîneur gratuit de speedflip Rocket League pour ton deuxième écran ou pour t’entraîner à la manette sans le jeu. Aucun BakkesMod ni installation du jeu nécessaire. Il est inutile de désactiver Easy Anti-Cheat (EAC).",
+    "eacQuestion": "Dois-je désactiver Easy Anti-Cheat (EAC) ?",
+    "eacAnswer": "Non. Speedflip Lab lit uniquement les entrées de la manette via la Gamepad API du navigateur. Il n’accède pas à Rocket League, ne modifie pas le jeu, n’injecte aucun code et ne nécessite pas BakkesMod. EAC peut rester activé. Il ne s’agit pas d’une approbation officielle d’Epic Games ou de Psyonix.",
     "startTraining": "Commencer ↓",
     "learnSpeedflip": "Apprendre le speedflip ↓",
     "secondTitle": "Entraînement sur deuxième écran",
@@ -237,11 +245,14 @@ const LAB_STRINGS = {
     "assetLabel": "Modèle 3D :",
     "assetShading": "géométrie avec rendu technique personnalisé.",
     "webVersionLabel": "Entraînement",
+    "githubLink": "Voir sur GitHub",
     "analyticsAvailability": "Les statistiques sont activées par défaut sur le site publié et ne sont pas chargées dans les copies hors ligne."
   },
   "es": {
     "heroTitle": "Domina el speedflip.",
-    "heroLead": "Entrenador gratuito de speedflip de Rocket League para tu segundo monitor o para practicar con mando sin el juego. No requiere BakkesMod ni instalar el juego.",
+    "heroLead": "Entrenador gratuito de speedflip de Rocket League para tu segundo monitor o para practicar con mando sin el juego. No requiere BakkesMod ni instalar el juego. No hace falta desactivar Easy Anti-Cheat (EAC).",
+    "eacQuestion": "¿Tengo que desactivar Easy Anti-Cheat (EAC)?",
+    "eacAnswer": "No. Speedflip Lab solo lee las entradas del mando a través de la Gamepad API del navegador. No accede a Rocket League, no modifica el juego, no inyecta código ni requiere BakkesMod. Puedes mantener EAC activado. Esto no constituye una aprobación oficial de Epic Games o Psyonix.",
     "startTraining": "Empezar ↓",
     "learnSpeedflip": "Aprender el speedflip ↓",
     "secondTitle": "Entrenamiento en segundo monitor",
@@ -317,11 +328,14 @@ const LAB_STRINGS = {
     "assetLabel": "Modelo 3D:",
     "assetShading": "geometría con sombreado técnico personalizado.",
     "webVersionLabel": "Práctica",
+    "githubLink": "Ver en GitHub",
     "analyticsAvailability": "Las estadísticas están activadas por defecto en el sitio publicado y no se cargan en las copias sin conexión."
   },
   "pt-BR": {
     "heroTitle": "Domine o speedflip.",
-    "heroLead": "Treinador gratuito de speedflip do Rocket League para seu segundo monitor ou treino independente com controle. Sem BakkesMod e sem precisar instalar o jogo.",
+    "heroLead": "Treinador gratuito de speedflip do Rocket League para seu segundo monitor ou treino independente com controle. Sem BakkesMod e sem precisar instalar o jogo. Não é necessário desativar o Easy Anti-Cheat (EAC).",
+    "eacQuestion": "Preciso desativar o Easy Anti-Cheat (EAC)?",
+    "eacAnswer": "Não. O Speedflip Lab apenas lê as entradas do controle pela Gamepad API do navegador. Não acessa nem modifica o Rocket League, não injeta código no jogo e não exige BakkesMod. O EAC pode continuar ativado. Isso não representa uma aprovação oficial da Epic Games ou da Psyonix.",
     "startTraining": "Começar treino ↓",
     "learnSpeedflip": "Aprender speedflip ↓",
     "secondTitle": "Treino no segundo monitor",
@@ -397,11 +411,14 @@ const LAB_STRINGS = {
     "assetLabel": "Modelo 3D:",
     "assetShading": "geometria com sombreamento técnico personalizado.",
     "webVersionLabel": "Treino",
+    "githubLink": "Ver no GitHub",
     "analyticsAvailability": "As estatísticas são ativadas por padrão no site publicado e não são carregadas nas cópias offline."
   },
   "it": {
     "heroTitle": "Padroneggia lo speedflip.",
-    "heroLead": "Allenatore gratuito di speedflip per Rocket League, sul secondo monitor o per esercitarti con il controller senza il gioco. Non servono BakkesMod né il gioco installato.",
+    "heroLead": "Allenatore gratuito di speedflip per Rocket League, sul secondo monitor o per esercitarti con il controller senza il gioco. Non servono BakkesMod né il gioco installato. Non è necessario disattivare Easy Anti-Cheat (EAC).",
+    "eacQuestion": "Devo disattivare Easy Anti-Cheat (EAC)?",
+    "eacAnswer": "No. Speedflip Lab legge solo gli input del controller tramite la Gamepad API del browser. Non accede a Rocket League, non modifica il gioco, non inietta codice e non richiede BakkesMod. Puoi lasciare EAC attivo. Non si tratta di un’approvazione ufficiale di Epic Games o Psyonix.",
     "startTraining": "Inizia ↓",
     "learnSpeedflip": "Impara lo speedflip ↓",
     "secondTitle": "Allenamento sul secondo monitor",
@@ -477,11 +494,14 @@ const LAB_STRINGS = {
     "assetLabel": "Modello 3D:",
     "assetShading": "geometria con ombreggiatura tecnica personalizzata.",
     "webVersionLabel": "Allenamento",
+    "githubLink": "Vedi su GitHub",
     "analyticsAvailability": "Le statistiche sono attive per impostazione predefinita sul sito pubblicato e non vengono caricate nelle copie offline."
   },
   "ar": {
     "heroTitle": "أتقن حركة سبيد فليب.",
-    "heroLead": "مدرب مجاني لحركة سبيد فليب في روكيت ليغ على شاشتك الثانية أو للتدريب المستقل بوحدة التحكم. لا تحتاج إلى BakkesMod أو تثبيت اللعبة للتدرب على الإدخال.",
+    "heroLead": "مدرب مجاني لحركة سبيد فليب في روكيت ليغ على شاشتك الثانية أو للتدريب المستقل بوحدة التحكم. لا تحتاج إلى BakkesMod أو تثبيت اللعبة للتدرب على الإدخال. لا حاجة إلى تعطيل Easy Anti-Cheat (EAC).",
+    "eacQuestion": "هل أحتاج إلى تعطيل Easy Anti-Cheat (EAC)؟",
+    "eacAnswer": "لا. يقرأ Speedflip Lab مدخلات وحدة التحكم فقط عبر Gamepad API في المتصفح. لا يصل إلى Rocket League أو يعدل اللعبة أو يحقن شيفرة فيها ولا يتطلب BakkesMod. يمكنك إبقاء EAC مفعلاً. لا يمثل ذلك موافقة رسمية من Epic Games أو Psyonix.",
     "startTraining": "ابدأ التدريب ↓",
     "learnSpeedflip": "تعلم سبيد فليب ↓",
     "secondTitle": "التدريب على الشاشة الثانية",
@@ -557,11 +577,14 @@ const LAB_STRINGS = {
     "assetLabel": "النموذج ثلاثي الأبعاد:",
     "assetShading": "هندسة بتظليل مخطط مخصص.",
     "webVersionLabel": "تدريب الإدخال",
+    "githubLink": "عرض على GitHub",
     "analyticsAvailability": "تُفعّل إحصاءات الزيارات افتراضياً على الموقع المنشور، ولا تُحمّل في النسخ غير المتصلة بالإنترنت."
   },
   "nl": {
     "heroTitle": "Beheers de speedflip.",
-    "heroLead": "Gratis Rocket League-speedfliptrainer voor je tweede scherm of zelfstandig oefenen met een controller. Geen BakkesMod of game-installatie nodig.",
+    "heroLead": "Gratis Rocket League-speedfliptrainer voor je tweede scherm of zelfstandig oefenen met een controller. Geen BakkesMod of game-installatie nodig. Je hoeft Easy Anti-Cheat (EAC) niet uit te schakelen.",
+    "eacQuestion": "Moet ik Easy Anti-Cheat (EAC) uitschakelen?",
+    "eacAnswer": "Nee. Speedflip Lab leest alleen controllerinvoer via de Gamepad API van de browser. Het krijgt geen toegang tot Rocket League, wijzigt het spel niet, injecteert geen code en vereist geen BakkesMod. EAC kan ingeschakeld blijven. Dit is geen officiële goedkeuring van Epic Games of Psyonix.",
     "startTraining": "Start training ↓",
     "learnSpeedflip": "Leer de speedflip ↓",
     "secondTitle": "Training op tweede scherm",
@@ -637,11 +660,14 @@ const LAB_STRINGS = {
     "assetLabel": "3D-model:",
     "assetShading": "geometrie met aangepaste blauwdrukweergave.",
     "webVersionLabel": "Inputtraining",
+    "githubLink": "Bekijk op GitHub",
     "analyticsAvailability": "De bezoekersstatistieken zijn standaard ingeschakeld op de gepubliceerde website en worden niet geladen in offline kopieën."
   },
   "pl": {
     "heroTitle": "Opanuj speedflip.",
-    "heroLead": "Darmowy trener speedflipa w Rocket League na drugi monitor lub do samodzielnych ćwiczeń z kontrolerem. Nie wymaga BakkesMod ani instalacji gry.",
+    "heroLead": "Darmowy trener speedflipa w Rocket League na drugi monitor lub do samodzielnych ćwiczeń z kontrolerem. Nie wymaga BakkesMod ani instalacji gry. Nie trzeba wyłączać Easy Anti-Cheat (EAC).",
+    "eacQuestion": "Czy muszę wyłączyć Easy Anti-Cheat (EAC)?",
+    "eacAnswer": "Nie. Speedflip Lab odczytuje wyłącznie dane wejściowe kontrolera za pomocą Gamepad API przeglądarki. Nie uzyskuje dostępu do Rocket League, nie modyfikuje gry, nie wstrzykuje kodu i nie wymaga BakkesMod. EAC może pozostać włączony. Nie jest to oficjalna zgoda Epic Games ani Psyonix.",
     "startTraining": "Rozpocznij trening ↓",
     "learnSpeedflip": "Naucz się speedflipa ↓",
     "secondTitle": "Trening na drugim monitorze",
@@ -717,11 +743,14 @@ const LAB_STRINGS = {
     "assetLabel": "Model 3D:",
     "assetShading": "geometria z niestandardowym cieniowaniem technicznym.",
     "webVersionLabel": "Trening",
+    "githubLink": "Zobacz na GitHub",
     "analyticsAvailability": "Statystyki są domyślnie włączone na opublikowanej stronie i nie są ładowane w kopiach offline."
   },
   "tr": {
     "heroTitle": "Speedflip hareketinde ustalaş.",
-    "heroLead": "İkinci monitörün veya bağımsız kontrolcü antrenmanı için ücretsiz Rocket League speedflip eğitmeni. BakkesMod veya oyun kurulumu gerekmez.",
+    "heroLead": "İkinci monitörün veya bağımsız kontrolcü antrenmanı için ücretsiz Rocket League speedflip eğitmeni. BakkesMod veya oyun kurulumu gerekmez. Easy Anti-Cheat (EAC) özelliğini devre dışı bırakmak gerekmez.",
+    "eacQuestion": "Easy Anti-Cheat (EAC) özelliğini devre dışı bırakmam gerekiyor mu?",
+    "eacAnswer": "Hayır. Speedflip Lab yalnızca tarayıcının Gamepad API üzerinden kontrolcü girdilerini okur. Rocket League’e erişmez, oyunu değiştirmez, oyuna kod enjekte etmez ve BakkesMod gerektirmez. EAC açık kalabilir. Bu, Epic Games veya Psyonix tarafından verilmiş resmi bir onay değildir.",
     "startTraining": "Antrenmana başla ↓",
     "learnSpeedflip": "Speedflip öğren ↓",
     "secondTitle": "İkinci ekranda antrenman",
@@ -797,6 +826,7 @@ const LAB_STRINGS = {
     "assetLabel": "3B model:",
     "assetShading": "özel teknik çizim gölgelendirmeli geometri.",
     "webVersionLabel": "Girdi antrenmanı",
+    "githubLink": "GitHub’da görüntüle",
     "analyticsAvailability": "Ziyaret istatistikleri yayımlanan web sitesinde varsayılan olarak etkindir ve çevrimdışı kopyalarda yüklenmez."
   }
 };

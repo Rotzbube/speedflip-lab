@@ -1,6 +1,8 @@
 # Speedflip Lab
 
-Master your Rocket League speedflips directly in your browser. No BakkesMod or game installation required for standalone input practice.
+Master your Rocket League speedflips directly in your browser. No BakkesMod required, and no need to disable Easy Anti-Cheat (EAC). A game installation is not needed for standalone input practice.
+
+Speedflip Lab only reads controller inputs through the browser's Gamepad API. It does not access or modify Rocket League or inject code into the game. Being able to practice with EAC enabled was one of the main reasons for creating this passion project. This is not an official approval by Epic Games or Psyonix.
 
 [![Launch Speedflip Lab](https://img.shields.io/badge/PLAY_NOW-Speedflip_Lab-00C853?style=for-the-badge)](https://rotzbube.github.io/speedflip-lab/)
 

@@ -29,3 +29,9 @@ header .lang-select select{max-width:150px}
 header .header-actions .lab-outline,header .kofi-link{white-space:normal;text-align:center;min-width:0}
 @media(max-width:1050px){header{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}header .header-tools{max-width:100%}}
 @media(max-width:780px){header{grid-template-columns:minmax(0,1fr);gap:12px}header .header-tools{justify-self:stretch;align-items:flex-start}header .header-actions{justify-content:flex-start}}
+
+/* Web-only source repository link. */
+header .lab-github-link{gap:7px;min-height:42px}
+header .lab-github-link svg{flex:none}
+header .lab-github-link span{min-width:0;overflow-wrap:anywhere}
+header .lab-github-link:focus-visible{outline:2px solid #54d7f0;outline-offset:3px}
