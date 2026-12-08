@@ -26,4 +26,12 @@
 - For UI changes, test the affected behavior in a browser (desktop, responsive layout and offline where applicable). Test with a real controller where available; otherwise disclose that hardware testing is outstanding.
 - Avoid unrelated rewrites and unnecessary dependencies. Update README.md when user-facing behavior or build instructions change.
 
+## User acceptance testing before merge
+- For every user-facing change, include a direct link to the exact PR branch (or its ZIP archive), a short test checklist, and the expected result for each check. Prefer a local test before merging; never require publishing to production just to test.
+- On Windows, open the PR's head branch on GitHub, choose Code > Download ZIP, and extract the archive. For shared trainer logic, open `offline.html` in Chrome or Edge, connect the controller, and test the changed behavior with real inputs. No build or server is required for this file. For web-only features, use the complete extracted folder instead.
+- To test the full web version, open a terminal in the extracted folder and run `python -m http.server 8080` (Python required), then open `http://localhost:8080/` in Chrome or Edge. Do not rely on opening `index.html` directly from disk for GLB loading. Stop the server with Ctrl+C.
+- Tailor the checklist to the change: controller inputs and attempt scoring, both practice modes, repeated attempts with held buttons and timing edge cases; for animation/layout changes, test scrolling, manual playback, both flip directions, screen sizes and affected languages including RTL. Check the browser console for errors where relevant.
+- Verify the displayed version and tested branch/commit. State which automated, browser and physical-controller checks actually passed and which remain outstanding. If the user reports a failure on the public site, first verify that the PR was merged and GitHub Pages deployed the intended version; suggest Ctrl+F5 before proposing another fix.
+- Keep PR descriptions in English, with at most three to five concise change bullets and a short test status. Give the maintainer concise test steps and the PR link in the chat. Merge only with explicit approval.
+
 See [DEVELOPMENT.md](DEVELOPMENT.md) for file layout, build commands and test instructions.
