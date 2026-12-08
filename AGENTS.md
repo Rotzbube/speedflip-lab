@@ -25,3 +25,5 @@
 - Check JavaScript syntax, relevant HTML and asset paths, and inspect the resulting diff.
 - For UI changes, test the affected behavior in a browser (desktop, responsive layout and offline where applicable). Test with a real controller where available; otherwise disclose that hardware testing is outstanding.
 - Avoid unrelated rewrites and unnecessary dependencies. Update README.md when user-facing behavior or build instructions change.
+
+See [DEVELOPMENT.md](DEVELOPMENT.md) for file layout, build commands and test instructions.
