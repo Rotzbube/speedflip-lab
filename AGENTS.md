@@ -14,6 +14,7 @@
 - Preserve controller detection, live stick visualization, speedflip angle/cancel/first-jump analysis, practice modes, settings, statistics and existing translations unless explicitly requested.
 - Keep analytics behavior and privacy controls unchanged unless explicitly requested.
 - Maintain GitHub Pages compatibility with the /speedflip-lab/ subpath and relative asset URLs.
+- Google Search Console verification, robots.txt and the central sitemap are maintained in Rotzbube/rotzbube.github.io. Do not reintroduce a project-specific verification tag or sitemap; preserve this project's canonical URL and SEO metadata, including its favicon.
 
 ## Graphics and animation
 - For Octane artwork or 3D assets, use only assets with verified permission for redistribution and record provenance/licensing. Keep large assets separate from authored source where possible, with an appropriate offline packaging strategy.
