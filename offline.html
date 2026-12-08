@@ -10,17 +10,17 @@
 
 </style>
 </head><body><main>
-<header><div><div class="kicker" data-i18n="Input practice / v1.1.2">Input practice / v1.1.2</div><h1>Speedflip Lab · Offline</h1><p class="muted" data-i18n="Rocket League · Offline Controller Trainer">Rocket League · Second-screen &amp; standalone controller trainer</p></div><div class="header-tools"><div class="header-actions"><label class="lang-select"><span data-i18n="Sprache">Language</span><select aria-label="Language" id="language"><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="it">Italiano</option><option value="ar">العربية</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="tr">Türkçe</option></select></label></div><div class="chip" id="connection"><span class="dot"></span><span id="conntext">Connect controller and press a button</span></div></div></header>
+<header><div><div class="kicker" data-i18n="Input practice / v1.1.3">Input practice / v1.1.3</div><h1>Speedflip Lab · Offline</h1><p class="muted" data-i18n="Rocket League · Offline Controller Trainer">Rocket League · Second-screen &amp; standalone controller trainer</p></div><div class="header-tools"><div class="header-actions"><label class="lang-select"><span data-i18n="Sprache">Language</span><select aria-label="Language" id="language"><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="it">Italiano</option><option value="ar">العربية</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="tr">Türkçe</option></select></label></div><div class="chip" id="connection"><span class="dot"></span><span id="conntext">Connect controller and press a button</span></div></div></header>
 <div class="layout"><section class="card stickcard"><div class="topline"><h2 data-i18n="Linker Analogstick">Left analog stick</h2><span class="chip" id="poll">— Hz polling</span></div>
 <svg aria-label="Live analog stick with target zones" class="stick" data-i18n-aria="Live Analogstick mit Zielzonen" viewbox="0 0 340 340"><circle cx="170" cy="170" fill="#0b1420" r="145" stroke="#34465d" stroke-width="2"></circle><circle cx="170" cy="170" fill="none" r="108.75" stroke="#28374b" stroke-dasharray="3 6"></circle><circle cx="170" cy="170" fill="none" r="72.5" stroke="#28374b"></circle><path d="M25 170H315M170 25V315" stroke="#34465d" stroke-dasharray="5 5"></path><g id="zones"></g><circle cx="170" cy="170" fill="#354357" id="deadCircle" opacity=".8" r="7.25"></circle><circle cx="170" cy="170" fill="none" id="dodgeCircle" r="72.5" stroke="#8390a0" stroke-dasharray="4 5"></circle><path fill="none" id="trail" opacity=".4" stroke="#54d7f0" stroke-linecap="round" stroke-width="2.5"></path><line id="vector" stroke="#54d7f0" stroke-width="3" x1="170" x2="170" y1="170" y2="170"></line><circle cx="170" cy="170" fill="#ffd078" id="dodgeMark" r="6" stroke="#101925" stroke-width="2" visibility="hidden"></circle><circle cx="170" cy="170" fill="#57e4a8" id="cancelMark" r="6" stroke="#101925" stroke-width="2" visibility="hidden"></circle><circle cx="170" cy="170" fill="#e8fbff" id="stickDot" r="9" stroke="#54d7f0" stroke-width="3"></circle><g fill="#a5b7cd" font-size="11" text-anchor="middle"><text data-i18n="0° VORNE" x="170" y="16">0° FORWARD</text><text x="17" y="163">L</text><text x="323" y="163">R</text><text data-i18n="180° HINTEN" x="170" y="335">180° BACK</text></g></svg>
-<div class="labels"><span><i class="swatch" style="background:#54d7f0"></i><span data-i18n="Dodge-Ziel">Dodge target</span></span><span><i class="swatch" style="background:#57e4a8"></i><span data-i18n="Cancel-Ziel">Cancel target</span></span><span><i class="swatch" style="background:#ffd078"></i><span data-i18n="Letzter Dodge">Last dodge</span></span></div>
+<div class="labels"><span><i class="swatch" style="background:#57e4a8"></i><span data-i18n="Dodge-Ziel">Dodge target</span></span><span><i class="swatch" style="background:#ffd078"></i><span data-i18n="Dodge-Toleranz">Dodge tolerance</span></span><span><i class="swatch" style="background:#57e4a8"></i><span data-i18n="Cancel-Ziel">Cancel target</span></span><span><i class="swatch" style="background:#edf5ff;border-radius:50%;border:1px solid #778ca5"></i><span data-i18n="Letzter Dodge">Last dodge</span></span></div><small data-i18n="Zielzonen-Hinweis">Green: on target. Yellow: close. Outside: off target. The last dodge marker uses the same grading colors.</small>
 <div class="live"><div><small>X</small><b id="xval">0.00</b></div><div><small>Y</small><b id="yval">0.00</b></div><div><small data-i18n="Winkel">Angle</small><b id="aval">—</b></div></div><div class="labels"><span class="key" data-i18n="JUMP" id="jumpKey">JUMP</span><span class="key" id="boostKey">BOOST</span><span class="key" data-i18n="GAS" id="gasKey">THROTTLE</span></div><small data-i18n="Winkel ab vorne: links negativ, rechts positiv.">Angle from forward: left negative, right positive.</small></section>
 <section class="card"><div class="topline"><h2 data-i18n="Versuchsauswertung">Attempt analysis</h2><span class="chip" id="modeBadge">Free practice</span></div><div aria-live="polite" class="status"><strong id="phaseTitle">Ready</strong><p class="muted" id="phaseText">Connect your controller and jump twice.</p></div><div class="steps" id="steps"><div class="step" data-i18n="Start">Start</div><div class="step" data-i18n="Jump 1">Jump 1</div><div class="step">Dodge</div><div class="step">Cancel</div></div>
 <div class="metrics" id="metrics"></div><p class="feedback" id="feedback">Results appear automatically after your attempt.</p><div class="buttons"><button class="primary" data-i18n="Neuer Versuch" id="reset">New attempt</button><button data-i18n="Demo testen" id="demo">Try demo</button><button data-i18n="Verlauf löschen" id="clear">Clear history</button><button data-i18n="CSV exportieren" id="export">Export CSV</button></div></section></div>
 <section class="card settings"><h2 data-i18n="Controller &amp; Trainingsprofil">Controller &amp; training profile</h2><div class="settings-grid"><label><span data-i18n="Controller">Controller</span><select id="controller"><option value="auto">Automatic</option></select></label><label><span data-i18n="Übungsmodus">Practice mode</span><select id="mode"><option data-i18n="Freies Training" value="free">Free practice</option><option data-i18n="Kickoff (Boost/Gas → Jump)" value="kickoff">Kickoff (Boost/Throttle → Jump)</option></select></label><label><span data-i18n="Flip-Richtung">Flip direction</span><select id="side"><option data-i18n="Beide Seiten" value="both">Both sides</option><option data-i18n="Nur links" value="left">Left only</option><option data-i18n="Nur rechts" value="right">Right only</option></select></label><label><span data-i18n="Jump-Taste">Jump button</span><select id="jump"></select></label><label><span data-i18n="Boost-Taste">Boost button</span><select id="boost"></select></label><label><span data-i18n="Gas-Taste">Throttle button</span><select id="gas"></select></label><label><span data-i18n="Reset-Taste (optional)">Reset button (optional)</span><select id="resetButton"><option value="-1" data-i18n="Deaktiviert">Disabled</option></select></label></div><div class="buttons"><button data-i18n="Jump belegen" id="learnJump">Bind jump</button><button data-i18n="Boost belegen" id="learnBoost">Bind boost</button><button data-i18n="Gas belegen" id="learnGas">Bind throttle</button><button data-i18n="Reset belegen" id="learnResetButton">Bind reset</button><button data-i18n="Stick-Mitte kalibrieren" id="calibrate">Calibrate stick center</button></div><p class="muted" data-i18n="Reset bricht nur den aktuellen Versuch ab. Ergebnisse bleiben erhalten.">Reset cancels only the current attempt. Previous results are kept.</p><div class="notice" id="mappingNote">Default: PS Cross / Xbox A, PS Circle / Xbox B, R2 / RT. Use the bind buttons to customize.</div>
-<details><summary data-i18n="Erweiterte Einstellungen &amp; Richtwerte">Advanced settings &amp; targets</summary><div class="settings-grid" style="margin-top:12px"><label><span data-i18n="Linker Stick X (Achse)">Left stick X (axis)</span><input id="axisX" max="31" min="0" step="1" type="number" value="0"/></label><label><span data-i18n="Linker Stick Y (Achse)">Left stick Y (axis)</span><input id="axisY" max="31" min="0" step="1" type="number" value="1"/></label><label><span data-i18n="Controller-Deadzone">Controller deadzone</span><input id="dead" max="0.5" min="0" step="0.01" type="number" value="0.05"/></label><label><span data-i18n="Dodge-Deadzone (Näherung)">Dodge deadzone (approx.)</span><input id="dodge" max="1" min="0.1" step="0.05" type="number" value="0.50"/></label><label><span data-i18n="Dodge-Winkel min. (°)">Min. dodge angle (°)</span><input id="amin" max="80" min="1" type="number" value="20"/></label><label><span data-i18n="Dodge-Winkel max. (°)">Max. dodge angle (°)</span><input id="amax" max="89" min="2" type="number" value="30"/></label><label><span data-i18n="Cancel-Ziel max. (ms)">Max. cancel time (ms)</span><input id="cmax" max="300" min="10" type="number" value="50"/></label><label><span data-i18n="Cancel nach hinten min. (Y)">Min. backward cancel (Y)</span><input id="cy" max="1" min="0.1" step="0.05" type="number" value="0.75"/></label><label><span data-i18n="Cancel-Abweichung (°)">Cancel angle tolerance (°)</span><input id="ca" max="80" min="5" type="number" value="25"/></label><label><span data-i18n="First Jump ab Start min. (ms)">Min. first jump from start (ms)</span><input id="jmin" max="2000" min="0" type="number" value="350"/></label><label><span data-i18n="First Jump ab Start max. (ms)">Max. first jump from start (ms)</span><input id="jmax" max="3000" min="1" type="number" value="500"/></label><label><span data-i18n="Jump 1 Haltedauer max. (ms)">Max. first jump hold (ms)</span><input id="hmax" max="500" min="10" type="number" value="100"/></label><label><span data-i18n="Jump 1 → Dodge max. (ms)">Max. jump 1 → dodge (ms)</span><input id="gmax" max="1500" min="30" type="number" value="150"/></label></div><p class="notice" data-i18n="Die grünen Bereiche sind einstellbare Übungsziele, keine offiziellen Engine-Grenzwerte. Dodge-Deadzone wird hier radial angenähert; RL verarbeitet Eingaben anders. Das Profil trainiert den klassischen diagonalen Stick-Speedflip ohne Directional Air Roll. Einstellungen werden, soweit der Browser es erlaubt, lokal gespeichert.">Green ranges are adjustable training targets, not official engine limits. Dodge deadzone is approximated radially; RL processes inputs differently. This profile trains classic diagonal speedflips without directional air roll. Settings are saved locally when supported.</p><button data-i18n="Standardwerte wiederherstellen" id="defaults" style="margin-top:10px">Restore defaults</button></details></section>
+<details><summary data-i18n="Erweiterte Einstellungen &amp; Richtwerte">Advanced settings &amp; targets</summary><div class="settings-grid" style="margin-top:12px"><label><span data-i18n="Linker Stick X (Achse)">Left stick X (axis)</span><input id="axisX" max="31" min="0" step="1" type="number" value="0"/></label><label><span data-i18n="Linker Stick Y (Achse)">Left stick Y (axis)</span><input id="axisY" max="31" min="0" step="1" type="number" value="1"/></label><label><span data-i18n="Controller-Deadzone">Controller deadzone</span><input id="dead" max="0.5" min="0" step="0.01" type="number" value="0.05"/></label><label><span data-i18n="Dodge-Deadzone (Näherung)">Dodge deadzone (approx.)</span><input id="dodge" max="1" min="0.1" step="0.05" type="number" value="0.50"/></label><label><span data-i18n="Dodge-Winkel min. (°)">Min. dodge angle (°)</span><input id="amin" max="80" min="1" type="number" value="22"/></label><label><span data-i18n="Dodge-Winkel max. (°)">Max. dodge angle (°)</span><input id="amax" max="89" min="2" type="number" value="38"/></label><label><span data-i18n="Cancel-Ziel max. (ms)">Max. cancel time (ms)</span><input id="cmax" max="300" min="10" type="number" value="50"/></label><label><span data-i18n="Cancel nach hinten min. (Y)">Min. backward cancel (Y)</span><input id="cy" max="1" min="0.1" step="0.05" type="number" value="0.80"/></label><label><span data-i18n="Cancel-Abweichung (°) · nur Hinweis">Cancel angle tolerance (°) · feedback only</span><input id="ca" max="80" min="5" type="number" value="25"/></label><label><span data-i18n="First Jump ab Start min. (ms)">Min. first jump from start (ms)</span><input id="jmin" max="2000" min="0" type="number" value="458"/></label><label><span data-i18n="First Jump ab Start max. (ms)">Max. first jump from start (ms)</span><input id="jmax" max="3000" min="1" type="number" value="583"/></label><label><span data-i18n="Jump 1 Haltedauer max. (ms)">Max. first jump hold (ms)</span><input id="hmax" max="500" min="10" type="number" value="100"/></label><label><span data-i18n="Jump 1 → Dodge max. (ms)">Max. jump 1 → dodge (ms)</span><input id="gmax" max="1500" min="30" type="number" value="150"/></label></div><p class="notice" data-i18n="Die grünen Bereiche sind einstellbare Übungsziele, keine offiziellen Engine-Grenzwerte. Dodge-Deadzone wird hier radial angenähert; RL verarbeitet Eingaben anders. Das Profil trainiert den klassischen diagonalen Stick-Speedflip ohne Directional Air Roll. Einstellungen werden, soweit der Browser es erlaubt, lokal gespeichert.">Green ranges are adjustable training targets, not official engine limits. Dodge deadzone is approximated radially; RL processes inputs differently. This profile trains classic diagonal speedflips without directional air roll. Settings are saved locally when supported.</p><button data-i18n="Standardwerte wiederherstellen" id="defaults" style="margin-top:10px">Restore defaults</button></details></section>
 <div class="bottom"><section class="card"><h2 data-i18n="Letzter Versuch · Input-Timeline">Last attempt · Input timeline</h2><svg aria-label="Timeline of stick X and Y, jump and boost" class="chart" data-i18n-aria="Zeitverlauf Stick X und Y sowie Sprung und Boost" id="chart" role="img" viewbox="0 0 540 220"></svg><div class="labels"><span><i class="swatch" style="background:#54d7f0"></i>Stick X</span><span><i class="swatch" style="background:#b397ff"></i><span data-i18n="Stick Y (+ hinten)">Stick Y (+ backward)</span></span><span><i class="swatch" style="background:#ffd078"></i><span data-i18n="Jump">Jump</span></span><span><i class="swatch" style="background:#57e4a8"></i>Boost</span></div><small data-i18n="Markierungen: J1 = First Jump, D = Dodge, C = Cancel. Timeline wird nach dem Versuch eingefroren.">Markers: J1 = first jump, D = dodge, C = cancel. Timeline freezes after the attempt.</small></section><section class="card"><h2 data-i18n="Session-Verlauf">Session history</h2><div class="stats"><div><small data-i18n="Versuche">Attempts</small><b id="count">0</b></div><div><small data-i18n="Grünquote">Success rate</small><b id="rate">—</b></div><div><small data-i18n="Bester Cancel">Best cancel</small><b id="best">—</b></div></div><div class="tablewrap"><table><thead><tr><th>#</th><th>Dodge</th><th>Cancel</th><th data-i18n="J1 Start">J1 start</th><th data-i18n="J1 Hold">J1 hold</th><th>J1→D</th><th data-i18n="Ergebnis">Result</th></tr></thead><tbody id="history"></tbody></table></div><small data-i18n="Letzte 12 Versuche sichtbar; CSV enthält die gesamte Session. Demo zählt nicht.">Last 12 attempts shown; CSV includes the entire session. Demo is excluded.</small></section></div>
-<section class="card" style="margin-top:16px"><h2 data-i18n="So trainierst du">How to train</h2><ol><li data-i18n="Controller per USB oder Bluetooth verbinden, Chrome/Edge öffnen und eine Controller-Taste drücken.">Connect your controller via USB or Bluetooth, open Chrome/Edge and press a controller button.</li><li data-i18n="Im freien Training Jump kurz drücken, loslassen und mit dem Stick 20–30° schräg nach vorne erneut Jump drücken.">In free practice, tap jump, release it, then jump again with the stick 20–30° diagonally forward.</li><li data-i18n="Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 350–500 ms).">Pull the stick straight back immediately. Kickoff first-jump timing is scored only after a new boost or throttle press (target: 350–500 ms).</li><li data-i18n="Nach Abschluss nur die Sprungtaste loslassen und wiederholen. Gas und Boost dürfen gehalten bleiben.">After finishing, release jump and repeat. You can keep throttle and boost held.</li></ol><p class="notice" data-i18n="Trainer sichtbar lassen. Hintergrundtabs können Eingaben verpassen.">Keep the trainer visible. Background tabs may miss inputs.</p><p class="notice"><span data-i18n="Die Datei sendet keine Daten und steuert weder Controller noch Spiel. Browser-Abfrage misst beobachtete Eingabezeiten, keine exakten Hardware-/RL-Ticks. Bei hoher Last, Hintergrundtabs oder kurzen Tastendrücken sind Abweichungen bzw. verpasste Eingaben möglich. Falls der Controller lokal nicht erkannt wird: Chrome/Edge verwenden oder die Datei per localhost ausliefern (z. B.">The trainer sends no training data and does not control your controller or game. Browser polling measures observed inputs, not exact hardware or RL ticks. High load, background tabs or very short presses may cause errors or missed inputs. If local controller detection fails, use Chrome/Edge or serve the file via localhost (e.g.</span> <code>python -m http.server 8000</code> <span data-i18n="im Dateiordner).">in the file directory).</span></p></section>
+<section class="card" style="margin-top:16px"><h2 data-i18n="So trainierst du">How to train</h2><ol><li data-i18n="Controller per USB oder Bluetooth verbinden, Chrome/Edge öffnen und eine Controller-Taste drücken.">Connect your controller via USB or Bluetooth, open Chrome/Edge and press a controller button.</li><li data-i18n="Im freien Training Jump kurz drücken, loslassen und mit dem Stick 22–38° schräg nach vorne erneut Jump drücken.">In free practice, tap jump, release it, then jump again with the stick 22–38° diagonally forward.</li><li data-i18n="Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 458–583 ms).">Pull the stick straight back immediately. Kickoff first-jump timing is scored only after a new boost or throttle press (target: 458–583 ms).</li><li data-i18n="Nach Abschluss nur die Sprungtaste loslassen und wiederholen. Gas und Boost dürfen gehalten bleiben.">After finishing, release jump and repeat. You can keep throttle and boost held.</li></ol><p class="notice" data-i18n="Trainer sichtbar lassen. Hintergrundtabs können Eingaben verpassen.">Keep the trainer visible. Background tabs may miss inputs.</p><p class="notice"><span data-i18n="Die Datei sendet keine Daten und steuert weder Controller noch Spiel. Browser-Abfrage misst beobachtete Eingabezeiten, keine exakten Hardware-/RL-Ticks. Bei hoher Last, Hintergrundtabs oder kurzen Tastendrücken sind Abweichungen bzw. verpasste Eingaben möglich. Falls der Controller lokal nicht erkannt wird: Chrome/Edge verwenden oder die Datei per localhost ausliefern (z. B.">The trainer sends no training data and does not control your controller or game. Browser polling measures observed inputs, not exact hardware or RL ticks. High load, background tabs or very short presses may cause errors or missed inputs. If local controller detection fails, use Chrome/Edge or serve the file via localhost (e.g.</span> <code>python -m http.server 8000</code> <span data-i18n="im Dateiordner).">in the file directory).</span></p></section>
 <footer><details class="privacy-notice"><summary data-i18n="Privacy notice">Privacy notice</summary><p data-i18n="Privacy local processing">Controller inputs and training results are processed locally in your browser.</p><p data-i18n="Analytics availability">Analytics is not loaded in offline copies.</p></details><div style="font-size:11px;opacity:.85;margin-top:8px">Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic. This material is not official and is not endorsed by Epic.</div></footer></main>
 <script>
 'use strict';
@@ -93,14 +93,12 @@ const I18N = {
     "Letzte 12 Versuche sichtbar; CSV enthält die gesamte Session. Demo zählt nicht.": "Letzte 12 Versuche sichtbar; CSV enthält die gesamte Session. Demo zählt nicht.",
     "So trainierst du": "So trainierst du",
     "Controller per USB oder Bluetooth verbinden, Chrome/Edge öffnen und eine Controller-Taste drücken.": "Controller per USB oder Bluetooth verbinden, Chrome/Edge öffnen und eine Controller-Taste drücken.",
-    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 20–30° schräg nach vorne erneut Jump drücken.": "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 20–30° schräg nach vorne erneut Jump drücken.",
-    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 350–500 ms).": "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 350–500 ms).",
+    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 22–38° schräg nach vorne erneut Jump drücken.": "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 22–38° schräg nach vorne erneut Jump drücken.",
+    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 458–583 ms).": "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 458–583 ms).",
     "Nach Abschluss nur die Sprungtaste loslassen und wiederholen. Gas und Boost dürfen gehalten bleiben.": "Nach Abschluss nur die Sprungtaste loslassen und wiederholen. Gas und Boost dürfen gehalten bleiben.",
     "Die Datei sendet keine Daten und steuert weder Controller noch Spiel. Browser-Abfrage misst beobachtete Eingabezeiten, keine exakten Hardware-/RL-Ticks. Bei hoher Last, Hintergrundtabs oder kurzen Tastendrücken sind Abweichungen bzw. verpasste Eingaben möglich. Falls der Controller lokal nicht erkannt wird: Chrome/Edge verwenden oder die Datei per localhost ausliefern (z. B.": "Die Datei sendet keine Daten und steuert weder Controller noch Spiel. Browser-Abfrage misst beobachtete Eingabezeiten, keine exakten Hardware-/RL-Ticks. Bei hoher Last, Hintergrundtabs oder kurzen Tastendrücken sind Abweichungen bzw. verpasste Eingaben möglich. Falls der Controller lokal nicht erkannt wird: Chrome/Edge verwenden oder die Datei per localhost ausliefern (z. B.",
     "im Dateiordner).": "im Dateiordner).",
     "Orientierung:": "Orientierung:",
-    "Dodge-Winkel 20–30°": "Dodge-Winkel 20–30°",
-    "Kickoff-Timing": "Kickoff-Timing",
     ". Unabhängiges Trainingswerkzeug, keine offizielle Rocket-League-Software.": ". Unabhängiges Trainingswerkzeug, keine offizielle Rocket-League-Software.",
     "Unterstütze das Projekt": "Unterstütze das Projekt",
     "Sprache": "Sprache",
@@ -196,7 +194,7 @@ const I18N = {
     "Zweiter Sprung erkannt": "Zweiter Sprung erkannt",
     "Stick nach hinten ziehen. Die Eingabe wird auch bei einem ungültigen Dodge gemessen.": "Stick nach hinten ziehen. Die Eingabe wird auch bei einem ungültigen Dodge gemessen.",
     "Kein gültiger Flip Cancel: hintere Zielzone nicht erreicht.": "Kein gültiger Flip Cancel: hintere Zielzone nicht erreicht.",
-    "Input practice / v1.1.2": "Input practice / v1.1.2"
+    "Input practice / v1.1.3": "Input practice / v1.1.3"
   },
   "en": {
     "Rocket League · Offline Controller Trainer": "Rocket League · Second-screen & standalone controller trainer",
@@ -266,14 +264,12 @@ const I18N = {
     "Letzte 12 Versuche sichtbar; CSV enthält die gesamte Session. Demo zählt nicht.": "Last 12 attempts shown; CSV includes the entire session. Demo is excluded.",
     "So trainierst du": "How to train",
     "Controller per USB oder Bluetooth verbinden, Chrome/Edge öffnen und eine Controller-Taste drücken.": "Connect your controller via USB or Bluetooth, open Chrome/Edge and press a controller button.",
-    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 20–30° schräg nach vorne erneut Jump drücken.": "In free practice, tap jump, release it, then jump again with the stick 20–30° diagonally forward.",
-    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 350–500 ms).": "Pull the stick straight back immediately. Kickoff first-jump timing is scored only after a new boost or throttle press (target: 350–500 ms).",
+    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 22–38° schräg nach vorne erneut Jump drücken.": "In free practice, tap jump, release it, then jump again with the stick 22–38° diagonally forward.",
+    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 458–583 ms).": "Pull the stick straight back immediately. Kickoff first-jump timing is scored only after a new boost or throttle press (target: 458–583 ms).",
     "Nach Abschluss nur die Sprungtaste loslassen und wiederholen. Gas und Boost dürfen gehalten bleiben.": "After finishing, release jump and repeat. You can keep throttle and boost held.",
     "Die Datei sendet keine Daten und steuert weder Controller noch Spiel. Browser-Abfrage misst beobachtete Eingabezeiten, keine exakten Hardware-/RL-Ticks. Bei hoher Last, Hintergrundtabs oder kurzen Tastendrücken sind Abweichungen bzw. verpasste Eingaben möglich. Falls der Controller lokal nicht erkannt wird: Chrome/Edge verwenden oder die Datei per localhost ausliefern (z. B.": "The trainer sends no training data and does not control your controller or game. Browser polling measures observed inputs, not exact hardware or RL ticks. High load, background tabs or very short presses may cause errors or missed inputs. If local controller detection fails, use Chrome/Edge or serve the file via localhost (e.g.",
     "im Dateiordner).": "in the file directory).",
     "Orientierung:": "References:",
-    "Dodge-Winkel 20–30°": "Dodge angle 20–30°",
-    "Kickoff-Timing": "Kickoff timing",
     ". Unabhängiges Trainingswerkzeug, keine offizielle Rocket-League-Software.": ". Independent training tool, not official Rocket League software.",
     "Unterstütze das Projekt": "Support the project",
     "Sprache": "Language",
@@ -369,7 +365,7 @@ const I18N = {
     "Zweiter Sprung erkannt": "Second jump detected",
     "Stick nach hinten ziehen. Die Eingabe wird auch bei einem ungültigen Dodge gemessen.": "Pull the stick back. Input is measured even after an invalid dodge.",
     "Kein gültiger Flip Cancel: hintere Zielzone nicht erreicht.": "No valid flip cancel: rear target zone not reached.",
-    "Input practice / v1.1.2": "Input practice / v1.1.2"
+    "Input practice / v1.1.3": "Input practice / v1.1.3"
   },
   "fr": {
     "Rocket League · Offline Controller Trainer": "Rocket League · Entraînement web · Sans BakkesMod",
@@ -439,14 +435,12 @@ const I18N = {
     "Letzte 12 Versuche sichtbar; CSV enthält die gesamte Session. Demo zählt nicht.": "12 derniers essais affichés ; le CSV contient toute la session. Démo exclue.",
     "So trainierst du": "Comment s’entraîner",
     "Controller per USB oder Bluetooth verbinden, Chrome/Edge öffnen und eine Controller-Taste drücken.": "Connectez la manette en USB ou Bluetooth, ouvrez Chrome/Edge et appuyez sur un bouton.",
-    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 20–30° schräg nach vorne erneut Jump drücken.": "En entraînement libre, appuyez brièvement sur saut, relâchez puis sautez à nouveau avec le stick à 20–30° vers l’avant.",
-    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 350–500 ms).": "Ramène immédiatement le stick vers l’arrière. Le temps du premier saut à l’engagement est évalué uniquement après un nouvel appui sur le boost ou l’accélérateur (objectif : 350–500 ms).",
+    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 22–38° schräg nach vorne erneut Jump drücken.": "En entraînement libre, appuyez brièvement sur saut, relâchez puis sautez à nouveau avec le stick à 22–38° vers l’avant.",
+    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 458–583 ms).": "Ramène immédiatement le stick vers l’arrière. Le temps du premier saut à l’engagement est évalué uniquement après un nouvel appui sur le boost ou l’accélérateur (objectif : 458–583 ms).",
     "Nach Abschluss nur die Sprungtaste loslassen und wiederholen. Gas und Boost dürfen gehalten bleiben.": "Après chaque essai, relâche le saut et recommence. Tu peux maintenir l’accélérateur et le boost.",
     "Die Datei sendet keine Daten und steuert weder Controller noch Spiel. Browser-Abfrage misst beobachtete Eingabezeiten, keine exakten Hardware-/RL-Ticks. Bei hoher Last, Hintergrundtabs oder kurzen Tastendrücken sind Abweichungen bzw. verpasste Eingaben möglich. Falls der Controller lokal nicht erkannt wird: Chrome/Edge verwenden oder die Datei per localhost ausliefern (z. B.": "Le trainer n’envoie aucune donnée d’entraînement et ne contrôle ni manette ni jeu. Le navigateur mesure les entrées observées, pas les ticks matériels/RL exacts. Charge élevée, onglet masqué ou pressions brèves peuvent fausser les mesures. Si la manette n’est pas détectée localement, utilisez Chrome/Edge ou localhost (ex.",
     "im Dateiordner).": "dans le dossier du fichier).",
     "Orientierung:": "Références :",
-    "Dodge-Winkel 20–30°": "Angle Dodge 20–30°",
-    "Kickoff-Timing": "Timing Kickoff",
     ". Unabhängiges Trainingswerkzeug, keine offizielle Rocket-League-Software.": ". Outil indépendant, non officiel Rocket League.",
     "Unterstütze das Projekt": "Soutenir le projet",
     "Sprache": "Langue",
@@ -542,7 +536,7 @@ const I18N = {
     "Zweiter Sprung erkannt": "Deuxième saut détecté",
     "Stick nach hinten ziehen. Die Eingabe wird auch bei einem ungültigen Dodge gemessen.": "Tirez le stick vers l’arrière. L’entrée est mesurée même après un dodge non valide.",
     "Kein gültiger Flip Cancel: hintere Zielzone nicht erreicht.": "Flip cancel non valide : zone arrière non atteinte.",
-    "Input practice / v1.1.2": "Entraînement / v1.1.2"
+    "Input practice / v1.1.3": "Entraînement / v1.1.3"
   },
   "es": {
     "Rocket League · Offline Controller Trainer": "Rocket League · Entrenador web · Sin BakkesMod",
@@ -612,14 +606,12 @@ const I18N = {
     "Letzte 12 Versuche sichtbar; CSV enthält die gesamte Session. Demo zählt nicht.": "Se muestran los últimos 12 intentos; CSV incluye toda la sesión. La demo no cuenta.",
     "So trainierst du": "Cómo entrenar",
     "Controller per USB oder Bluetooth verbinden, Chrome/Edge öffnen und eine Controller-Taste drücken.": "Conecta el mando por USB o Bluetooth, abre Chrome/Edge y pulsa un botón.",
-    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 20–30° schräg nach vorne erneut Jump drücken.": "En práctica libre, pulsa salto brevemente, suelta y vuelve a saltar con el stick a 20–30° hacia delante.",
-    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 350–500 ms).": "Lleva el stick directamente hacia atrás. El tiempo del primer salto en el saque solo se evalúa tras una nueva pulsación de turbo o aceleración (objetivo: 350–500 ms).",
+    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 22–38° schräg nach vorne erneut Jump drücken.": "En práctica libre, pulsa salto brevemente, suelta y vuelve a saltar con el stick a 22–38° hacia delante.",
+    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 458–583 ms).": "Lleva el stick directamente hacia atrás. El tiempo del primer salto en el saque solo se evalúa tras una nueva pulsación de turbo o aceleración (objetivo: 458–583 ms).",
     "Nach Abschluss nur die Sprungtaste loslassen und wiederholen. Gas und Boost dürfen gehalten bleiben.": "Al terminar, suelta el salto y repite. Puedes mantener la aceleración y el turbo.",
     "Die Datei sendet keine Daten und steuert weder Controller noch Spiel. Browser-Abfrage misst beobachtete Eingabezeiten, keine exakten Hardware-/RL-Ticks. Bei hoher Last, Hintergrundtabs oder kurzen Tastendrücken sind Abweichungen bzw. verpasste Eingaben möglich. Falls der Controller lokal nicht erkannt wird: Chrome/Edge verwenden oder die Datei per localhost ausliefern (z. B.": "El entrenador no envía datos de práctica ni controla el mando o el juego. El navegador mide entradas observadas, no ticks exactos de hardware/RL. Carga alta, pestañas en segundo plano o pulsaciones breves pueden causar errores. Si falla la detección local, usa Chrome/Edge o localhost (p. ej.",
     "im Dateiordner).": "en la carpeta del archivo).",
     "Orientierung:": "Referencias:",
-    "Dodge-Winkel 20–30°": "Ángulo Dodge 20–30°",
-    "Kickoff-Timing": "Tiempo Kickoff",
     ". Unabhängiges Trainingswerkzeug, keine offizielle Rocket-League-Software.": ". Herramienta independiente, no oficial de Rocket League.",
     "Unterstütze das Projekt": "Apoya el proyecto",
     "Sprache": "Idioma",
@@ -715,7 +707,7 @@ const I18N = {
     "Zweiter Sprung erkannt": "Segundo salto detectado",
     "Stick nach hinten ziehen. Die Eingabe wird auch bei einem ungültigen Dodge gemessen.": "Tira del stick hacia atrás. Se mide incluso tras un dodge no válido.",
     "Kein gültiger Flip Cancel: hintere Zielzone nicht erreicht.": "Flip cancel no válido: no se alcanzó la zona trasera.",
-    "Input practice / v1.1.2": "Práctica / v1.1.2"
+    "Input practice / v1.1.3": "Práctica / v1.1.3"
   },
   "pt-BR": {
     "Rocket League · Offline Controller Trainer": "Rocket League · Treinador web · Sem BakkesMod",
@@ -785,14 +777,12 @@ const I18N = {
     "Letzte 12 Versuche sichtbar; CSV enthält die gesamte Session. Demo zählt nicht.": "Últimas 12 tentativas visíveis; CSV inclui toda a sessão. A demo não conta.",
     "So trainierst du": "Como treinar",
     "Controller per USB oder Bluetooth verbinden, Chrome/Edge öffnen und eine Controller-Taste drücken.": "Conecte o controle por USB ou Bluetooth, abra Chrome/Edge e pressione um botão.",
-    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 20–30° schräg nach vorne erneut Jump drücken.": "No treino livre, toque pulo, solte e pule novamente com o analógico a 20–30° para frente.",
-    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 350–500 ms).": "Puxe o analógico imediatamente para trás. O tempo do primeiro pulo na saída só é avaliado após um novo acionamento de boost ou aceleração (alvo: 350–500 ms).",
+    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 22–38° schräg nach vorne erneut Jump drücken.": "No treino livre, toque pulo, solte e pule novamente com o analógico a 22–38° para frente.",
+    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 458–583 ms).": "Puxe o analógico imediatamente para trás. O tempo do primeiro pulo na saída só é avaliado após um novo acionamento de boost ou aceleração (alvo: 458–583 ms).",
     "Nach Abschluss nur die Sprungtaste loslassen und wiederholen. Gas und Boost dürfen gehalten bleiben.": "Ao terminar, solte o pulo e repita. Você pode manter aceleração e boost.",
     "Die Datei sendet keine Daten und steuert weder Controller noch Spiel. Browser-Abfrage misst beobachtete Eingabezeiten, keine exakten Hardware-/RL-Ticks. Bei hoher Last, Hintergrundtabs oder kurzen Tastendrücken sind Abweichungen bzw. verpasste Eingaben möglich. Falls der Controller lokal nicht erkannt wird: Chrome/Edge verwenden oder die Datei per localhost ausliefern (z. B.": "O treinador não envia dados de treino nem controla o controle ou jogo. O navegador mede entradas observadas, não ticks exatos de hardware/RL. Carga alta, abas em segundo plano ou toques curtos podem causar erros. Se a detecção local falhar, use Chrome/Edge ou localhost (ex.",
     "im Dateiordner).": "na pasta do arquivo).",
     "Orientierung:": "Referências:",
-    "Dodge-Winkel 20–30°": "Ângulo Dodge 20–30°",
-    "Kickoff-Timing": "Tempo Kickoff",
     ". Unabhängiges Trainingswerkzeug, keine offizielle Rocket-League-Software.": ". Ferramenta independente, não oficial de Rocket League.",
     "Unterstütze das Projekt": "Apoie o projeto",
     "Sprache": "Idioma",
@@ -888,7 +878,7 @@ const I18N = {
     "Zweiter Sprung erkannt": "Segundo salto detectado",
     "Stick nach hinten ziehen. Die Eingabe wird auch bei einem ungültigen Dodge gemessen.": "Puxe o analógico para trás. A entrada é medida mesmo após um dodge inválido.",
     "Kein gültiger Flip Cancel: hintere Zielzone nicht erreicht.": "Flip cancel inválido: zona traseira não atingida.",
-    "Input practice / v1.1.2": "Treino / v1.1.2"
+    "Input practice / v1.1.3": "Treino / v1.1.3"
   },
   "it": {
     "Rocket League · Offline Controller Trainer": "Rocket League · Trainer web · Senza BakkesMod",
@@ -958,14 +948,12 @@ const I18N = {
     "Letzte 12 Versuche sichtbar; CSV enthält die gesamte Session. Demo zählt nicht.": "Ultimi 12 tentativi visibili; CSV contiene tutta la sessione. Demo esclusa.",
     "So trainierst du": "Come allenarsi",
     "Controller per USB oder Bluetooth verbinden, Chrome/Edge öffnen und eine Controller-Taste drücken.": "Collega il controller via USB o Bluetooth, apri Chrome/Edge e premi un tasto.",
-    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 20–30° schräg nach vorne erneut Jump drücken.": "In allenamento libero, premi salto, rilascia e salta ancora con lo stick a 20–30° in avanti.",
-    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 350–500 ms).": "Porta subito lo stick indietro. Il tempo del primo salto alla partenza si valuta solo dopo una nuova pressione di boost o acceleratore (obiettivo: 350–500 ms).",
+    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 22–38° schräg nach vorne erneut Jump drücken.": "In allenamento libero, premi salto, rilascia e salta ancora con lo stick a 22–38° in avanti.",
+    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 458–583 ms).": "Porta subito lo stick indietro. Il tempo del primo salto alla partenza si valuta solo dopo una nuova pressione di boost o acceleratore (obiettivo: 458–583 ms).",
     "Nach Abschluss nur die Sprungtaste loslassen und wiederholen. Gas und Boost dürfen gehalten bleiben.": "Al termine, rilascia il salto e ripeti. Puoi mantenere acceleratore e boost.",
     "Die Datei sendet keine Daten und steuert weder Controller noch Spiel. Browser-Abfrage misst beobachtete Eingabezeiten, keine exakten Hardware-/RL-Ticks. Bei hoher Last, Hintergrundtabs oder kurzen Tastendrücken sind Abweichungen bzw. verpasste Eingaben möglich. Falls der Controller lokal nicht erkannt wird: Chrome/Edge verwenden oder die Datei per localhost ausliefern (z. B.": "Il trainer non invia dati di allenamento né controlla controller o gioco. Il browser misura input osservati, non tick hardware/RL esatti. Carico elevato, schede in background o pressioni brevi possono causare errori. Se il controller non è rilevato localmente, usa Chrome/Edge o localhost (es.",
     "im Dateiordner).": "nella cartella del file).",
     "Orientierung:": "Riferimenti:",
-    "Dodge-Winkel 20–30°": "Angolo Dodge 20–30°",
-    "Kickoff-Timing": "Timing Kickoff",
     ". Unabhängiges Trainingswerkzeug, keine offizielle Rocket-League-Software.": ". Strumento indipendente, non ufficiale di Rocket League.",
     "Unterstütze das Projekt": "Sostieni il progetto",
     "Sprache": "Lingua",
@@ -1061,7 +1049,7 @@ const I18N = {
     "Zweiter Sprung erkannt": "Secondo salto rilevato",
     "Stick nach hinten ziehen. Die Eingabe wird auch bei einem ungültigen Dodge gemessen.": "Tira lo stick indietro. L’input è misurato anche dopo un dodge non valido.",
     "Kein gültiger Flip Cancel: hintere Zielzone nicht erreicht.": "Flip cancel non valido: zona posteriore non raggiunta.",
-    "Input practice / v1.1.2": "Allenamento / v1.1.2"
+    "Input practice / v1.1.3": "Allenamento / v1.1.3"
   },
   "ar": {
     "Rocket League · Offline Controller Trainer": "Rocket League · تدريب عبر المتصفح · دون BakkesMod",
@@ -1131,14 +1119,12 @@ const I18N = {
     "Letzte 12 Versuche sichtbar; CSV enthält die gesamte Session. Demo zählt nicht.": "آخر 12 محاولة ظاهرة؛ CSV يتضمن الجلسة كاملة. العرض غير محسوب.",
     "So trainierst du": "طريقة التدريب",
     "Controller per USB oder Bluetooth verbinden, Chrome/Edge öffnen und eine Controller-Taste drücken.": "صل وحدة التحكم عبر USB أو Bluetooth، وافتح Chrome/Edge واضغط زرًا.",
-    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 20–30° schräg nach vorne erneut Jump drücken.": "في التدريب الحر اضغط القفز سريعًا، ثم حرره واقفز مجددًا والعصا بزاوية 20–30° للأمام.",
-    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 350–500 ms).": "اسحب العصا للخلف فوراً. لا يتم تقييم توقيت القفزة الأولى عند الانطلاق إلا بعد ضغطة جديدة على التعزيز أو التسارع (الهدف من 350 إلى 500 مللي ثانية).",
+    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 22–38° schräg nach vorne erneut Jump drücken.": "في التدريب الحر اضغط القفز سريعًا، ثم حرره واقفز مجددًا والعصا بزاوية 22–38° للأمام.",
+    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 458–583 ms).": "اسحب العصا للخلف فوراً. لا يتم تقييم توقيت القفزة الأولى عند الانطلاق إلا بعد ضغطة جديدة على التعزيز أو التسارع (الهدف من 458 إلى 583 مللي ثانية).",
     "Nach Abschluss nur die Sprungtaste loslassen und wiederholen. Gas und Boost dürfen gehalten bleiben.": "بعد الانتهاء حرر زر القفز وكرر المحاولة. يمكنك إبقاء التسارع والتعزيز مضغوطين.",
     "Die Datei sendet keine Daten und steuert weder Controller noch Spiel. Browser-Abfrage misst beobachtete Eingabezeiten, keine exakten Hardware-/RL-Ticks. Bei hoher Last, Hintergrundtabs oder kurzen Tastendrücken sind Abweichungen bzw. verpasste Eingaben möglich. Falls der Controller lokal nicht erkannt wird: Chrome/Edge verwenden oder die Datei per localhost ausliefern (z. B.": "لا يرسل المدرب بيانات التدريب ولا يتحكم بوحدة التحكم أو اللعبة. يقيس المتصفح المدخلات المرصودة لا توقيت العتاد أو RL الدقيق. الحمل العالي أو التبويبات الخلفية أو الضغطات القصيرة قد تسبب أخطاء. إذا تعذر اكتشاف الوحدة محليًا استخدم Chrome/Edge أو localhost (مثل",
     "im Dateiordner).": "في مجلد الملف).",
     "Orientierung:": "المراجع:",
-    "Dodge-Winkel 20–30°": "زاوية Dodge 20–30°",
-    "Kickoff-Timing": "توقيت Kickoff",
     ". Unabhängiges Trainingswerkzeug, keine offizielle Rocket-League-Software.": ". أداة تدريب مستقلة وغير رسمية لـ Rocket League.",
     "Unterstütze das Projekt": "ادعم المشروع",
     "Sprache": "اللغة",
@@ -1234,7 +1220,7 @@ const I18N = {
     "Zweiter Sprung erkannt": "تم رصد القفزة الثانية",
     "Stick nach hinten ziehen. Die Eingabe wird auch bei einem ungültigen Dodge gemessen.": "اسحب العصا للخلف. تُقاس الحركة حتى بعد مراوغة غير صالحة.",
     "Kein gültiger Flip Cancel: hintere Zielzone nicht erreicht.": "إلغاء القلب غير صالح: لم تصل العصا إلى المنطقة الخلفية.",
-    "Input practice / v1.1.2": "تدريب الإدخال / v1.1.2"
+    "Input practice / v1.1.3": "تدريب الإدخال / v1.1.3"
   },
   "nl": {
     "Rocket League · Offline Controller Trainer": "Rocket League · Browsertrainer · Zonder BakkesMod",
@@ -1304,14 +1290,12 @@ const I18N = {
     "Letzte 12 Versuche sichtbar; CSV enthält die gesamte Session. Demo zählt nicht.": "Laatste 12 pogingen zichtbaar; CSV bevat de hele sessie. Demo telt niet mee.",
     "So trainierst du": "Zo train je",
     "Controller per USB oder Bluetooth verbinden, Chrome/Edge öffnen und eine Controller-Taste drücken.": "Sluit de controller aan via USB of Bluetooth, open Chrome/Edge en druk op een knop.",
-    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 20–30° schräg nach vorne erneut Jump drücken.": "Tik in vrij oefenen op Jump, laat los en spring opnieuw met de stick 20–30° schuin naar voren.",
-    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 350–500 ms).": "Trek de stick direct recht naar achteren. Bij de aftrap wordt de eerste sprongtijd alleen beoordeeld na een nieuwe boost- of gasdruk (doel: 350–500 ms).",
+    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 22–38° schräg nach vorne erneut Jump drücken.": "Tik in vrij oefenen op Jump, laat los en spring opnieuw met de stick 22–38° schuin naar voren.",
+    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 458–583 ms).": "Trek de stick direct recht naar achteren. Bij de aftrap wordt de eerste sprongtijd alleen beoordeeld na een nieuwe boost- of gasdruk (doel: 458–583 ms).",
     "Nach Abschluss nur die Sprungtaste loslassen und wiederholen. Gas und Boost dürfen gehalten bleiben.": "Laat na afloop springen los en herhaal. Gas en boost mogen ingedrukt blijven.",
     "Die Datei sendet keine Daten und steuert weder Controller noch Spiel. Browser-Abfrage misst beobachtete Eingabezeiten, keine exakten Hardware-/RL-Ticks. Bei hoher Last, Hintergrundtabs oder kurzen Tastendrücken sind Abweichungen bzw. verpasste Eingaben möglich. Falls der Controller lokal nicht erkannt wird: Chrome/Edge verwenden oder die Datei per localhost ausliefern (z. B.": "De trainer verzendt geen trainingsdata en bestuurt controller of spel niet. De browser meet waargenomen invoer, geen exacte hardware/RL-ticks. Hoge belasting, achtergrondtabs of korte drukken kunnen fouten veroorzaken. Gebruik bij lokale detectieproblemen Chrome/Edge of localhost (bijv.",
     "im Dateiordner).": "in de bestandsmap).",
     "Orientierung:": "Bronnen:",
-    "Dodge-Winkel 20–30°": "Dodge-hoek 20–30°",
-    "Kickoff-Timing": "Kickoff-timing",
     ". Unabhängiges Trainingswerkzeug, keine offizielle Rocket-League-Software.": ". Onafhankelijke trainer, geen officiële Rocket League-software.",
     "Unterstütze das Projekt": "Steun het project",
     "Sprache": "Taal",
@@ -1407,7 +1391,7 @@ const I18N = {
     "Zweiter Sprung erkannt": "Tweede sprong gedetecteerd",
     "Stick nach hinten ziehen. Die Eingabe wird auch bei einem ungültigen Dodge gemessen.": "Trek de stick naar achteren. Invoer wordt ook gemeten na een ongeldige dodge.",
     "Kein gültiger Flip Cancel: hintere Zielzone nicht erreicht.": "Geen geldige flip cancel: achterste doelzone niet bereikt.",
-    "Input practice / v1.1.2": "Inputtraining / v1.1.2"
+    "Input practice / v1.1.3": "Inputtraining / v1.1.3"
   },
   "pl": {
     "Rocket League · Offline Controller Trainer": "Rocket League · Trener w przeglądarce · Bez BakkesMod",
@@ -1477,14 +1461,12 @@ const I18N = {
     "Letzte 12 Versuche sichtbar; CSV enthält die gesamte Session. Demo zählt nicht.": "Widoczne ostatnie 12 prób; CSV zawiera całą sesję. Demo się nie liczy.",
     "So trainierst du": "Jak trenować",
     "Controller per USB oder Bluetooth verbinden, Chrome/Edge öffnen und eine Controller-Taste drücken.": "Podłącz kontroler przez USB lub Bluetooth, otwórz Chrome/Edge i naciśnij przycisk.",
-    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 20–30° schräg nach vorne erneut Jump drücken.": "W treningu dowolnym krótko naciśnij skok, puść i skocz ponownie z gałką 20–30° ukośnie do przodu.",
-    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 350–500 ms).": "Natychmiast pociągnij drążek prosto w tył. Czas pierwszego skoku przy rozpoczęciu jest oceniany tylko po nowym naciśnięciu boostu lub gazu (cel: 350–500 ms).",
+    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 22–38° schräg nach vorne erneut Jump drücken.": "W treningu dowolnym krótko naciśnij skok, puść i skocz ponownie z gałką 22–38° ukośnie do przodu.",
+    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 458–583 ms).": "Natychmiast pociągnij drążek prosto w tył. Czas pierwszego skoku przy rozpoczęciu jest oceniany tylko po nowym naciśnięciu boostu lub gazu (cel: 458–583 ms).",
     "Nach Abschluss nur die Sprungtaste loslassen und wiederholen. Gas und Boost dürfen gehalten bleiben.": "Po zakończeniu puść skok i powtórz. Możesz nadal trzymać gaz i boost.",
     "Die Datei sendet keine Daten und steuert weder Controller noch Spiel. Browser-Abfrage misst beobachtete Eingabezeiten, keine exakten Hardware-/RL-Ticks. Bei hoher Last, Hintergrundtabs oder kurzen Tastendrücken sind Abweichungen bzw. verpasste Eingaben möglich. Falls der Controller lokal nicht erkannt wird: Chrome/Edge verwenden oder die Datei per localhost ausliefern (z. B.": "Trener nie przesyła danych treningowych ani nie steruje kontrolerem lub grą. Przeglądarka mierzy obserwowane wejście, nie dokładne ticki sprzętu/RL. Obciążenie, karty w tle lub krótkie naciśnięcia mogą powodować błędy. Przy problemach lokalnych użyj Chrome/Edge lub localhost (np.",
     "im Dateiordner).": "w folderze pliku).",
     "Orientierung:": "Źródła:",
-    "Dodge-Winkel 20–30°": "Kąt Dodge 20–30°",
-    "Kickoff-Timing": "Czas Kickoff",
     ". Unabhängiges Trainingswerkzeug, keine offizielle Rocket-League-Software.": ". Niezależne narzędzie, nieoficjalne oprogramowanie Rocket League.",
     "Unterstütze das Projekt": "Wesprzyj projekt",
     "Sprache": "Język",
@@ -1580,7 +1562,7 @@ const I18N = {
     "Zweiter Sprung erkannt": "Wykryto drugi skok",
     "Stick nach hinten ziehen. Die Eingabe wird auch bei einem ungültigen Dodge gemessen.": "Pociągnij drążek do tyłu. Wejście jest mierzone również po błędnym dodge.",
     "Kein gültiger Flip Cancel: hintere Zielzone nicht erreicht.": "Nieprawidłowy flip cancel: nie osiągnięto tylnej strefy.",
-    "Input practice / v1.1.2": "Trening / v1.1.2"
+    "Input practice / v1.1.3": "Trening / v1.1.3"
   },
   "tr": {
     "Rocket League · Offline Controller Trainer": "Rocket League · Tarayıcı antrenörü · BakkesMod gerekmez",
@@ -1650,14 +1632,12 @@ const I18N = {
     "Letzte 12 Versuche sichtbar; CSV enthält die gesamte Session. Demo zählt nicht.": "Son 12 deneme gösterilir; CSV tüm oturumu içerir. Demo sayılmaz.",
     "So trainierst du": "Nasıl antrenman yapılır",
     "Controller per USB oder Bluetooth verbinden, Chrome/Edge öffnen und eine Controller-Taste drücken.": "Kontrolcüyü USB veya Bluetooth ile bağla, Chrome/Edge aç ve bir tuşa bas.",
-    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 20–30° schräg nach vorne erneut Jump drücken.": "Serbest modda zıplamaya kısa bas, bırak ve çubuğu 20–30° çapraz ileri tutarak tekrar zıpla.",
-    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 350–500 ms).": "Çubuğu hemen düz geriye çek. Başlama vuruşunda ilk zıplama süresi yalnızca yeni bir boost veya gaz basışıyla değerlendirilir (hedef: 350–500 ms).",
+    "Im freien Training Jump kurz drücken, loslassen und mit dem Stick 22–38° schräg nach vorne erneut Jump drücken.": "Serbest modda zıplamaya kısa bas, bırak ve çubuğu 22–38° çapraz ileri tutarak tekrar zıpla.",
+    "Direkt danach den Stick gerade nach hinten ziehen. Beim Kickoff wird die First-Jump-Zeit nur mit neuem Boost- oder Gasimpuls bewertet (Ziel: 458–583 ms).": "Çubuğu hemen düz geriye çek. Başlama vuruşunda ilk zıplama süresi yalnızca yeni bir boost veya gaz basışıyla değerlendirilir (hedef: 458–583 ms).",
     "Nach Abschluss nur die Sprungtaste loslassen und wiederholen. Gas und Boost dürfen gehalten bleiben.": "Bitirince zıplama tuşunu bırak ve tekrarla. Gaz ve boost basılı kalabilir.",
     "Die Datei sendet keine Daten und steuert weder Controller noch Spiel. Browser-Abfrage misst beobachtete Eingabezeiten, keine exakten Hardware-/RL-Ticks. Bei hoher Last, Hintergrundtabs oder kurzen Tastendrücken sind Abweichungen bzw. verpasste Eingaben möglich. Falls der Controller lokal nicht erkannt wird: Chrome/Edge verwenden oder die Datei per localhost ausliefern (z. B.": "Antrenör veri göndermez, kontrolcüyü veya oyunu yönetmez. Tarayıcı gözlenen girdileri ölçer, kesin donanım/RL ticklerini değil. Yük, arka plan sekmesi veya kısa basışlar hataya yol açabilir. Yerel algılama başarısızsa Chrome/Edge veya localhost kullan (örn.",
     "im Dateiordner).": "dosya klasöründe).",
     "Orientierung:": "Kaynaklar:",
-    "Dodge-Winkel 20–30°": "Dodge açısı 20–30°",
-    "Kickoff-Timing": "Kickoff zamanlaması",
     ". Unabhängiges Trainingswerkzeug, keine offizielle Rocket-League-Software.": ". Bağımsız antrenman aracı, resmi Rocket League yazılımı değildir.",
     "Unterstütze das Projekt": "Projeyi destekle",
     "Sprache": "Dil",
@@ -1753,7 +1733,7 @@ const I18N = {
     "Zweiter Sprung erkannt": "İkinci zıplama algılandı",
     "Stick nach hinten ziehen. Die Eingabe wird auch bei einem ungültigen Dodge gemessen.": "Çubuğu geriye çekin. Geçersiz dodge sonrasında da giriş ölçülür.",
     "Kein gültiger Flip Cancel: hintere Zielzone nicht erreicht.": "Geçerli flip cancel yok: arka hedef bölgesine ulaşılmadı.",
-    "Input practice / v1.1.2": "Girdi antrenmanı / v1.1.2"
+    "Input practice / v1.1.3": "Girdi antrenmanı / v1.1.3"
   }
 };
 // Boost diagnostics, localized for all supported languages.
@@ -1966,6 +1946,100 @@ for(const [lang,label] of Object.entries({
   "tr": "Yeni başlangıç girdisi yok: ilk zıplama süresi değerlendirilmedi."
 })) I18N[lang]["Kein neuer Startimpuls: First-Jump-Zeit nicht bewertet."]=label;
 
+// Dodge grading and optional cancel-direction coaching.
+for(const [lang,entries] of Object.entries({
+  "de": {
+    "Dodge-Toleranz": "Dodge-Toleranz",
+    "Dodge im Zielbereich": "Dodge im Zielbereich",
+    "Dodge knapp daneben": "Dodge knapp daneben",
+    "Dodge außerhalb des Zielbereichs": "Dodge außerhalb des Zielbereichs",
+    "Cancel-Abweichung (°) · nur Hinweis": "Cancel-Abweichung (°) · nur Hinweis",
+    "Cancel-Stick gerader nach hinten ziehen (nur Hinweis).": "Cancel-Stick gerader nach hinten ziehen (nur Hinweis).",
+    "Zielzonen-Hinweis": "Grün: im Ziel. Gelb: knapp daneben. Außerhalb: nicht im Ziel. Der letzte Dodge wird entsprechend eingefärbt."
+  },
+  "en": {
+    "Dodge-Toleranz": "Dodge tolerance",
+    "Dodge im Zielbereich": "Dodge on target",
+    "Dodge knapp daneben": "Dodge close to target",
+    "Dodge außerhalb des Zielbereichs": "Dodge off target",
+    "Cancel-Abweichung (°) · nur Hinweis": "Cancel angle tolerance (°) · feedback only",
+    "Cancel-Stick gerader nach hinten ziehen (nur Hinweis).": "Pull the stick straighter back (feedback only).",
+    "Zielzonen-Hinweis": "Green: on target. Yellow: close. Outside: off target. The last dodge marker uses the same grading colors."
+  },
+  "fr": {
+    "Dodge-Toleranz": "Tolérance Dodge",
+    "Dodge im Zielbereich": "Dodge dans la cible",
+    "Dodge knapp daneben": "Dodge proche de la cible",
+    "Dodge außerhalb des Zielbereichs": "Dodge hors cible",
+    "Cancel-Abweichung (°) · nur Hinweis": "Tolérance d’angle Cancel (°) · conseil seul",
+    "Cancel-Stick gerader nach hinten ziehen (nur Hinweis).": "Ramène le stick plus droit vers l’arrière (conseil seul).",
+    "Zielzonen-Hinweis": "Vert : dans la cible. Jaune : proche. Hors des zones : hors cible. Le marqueur du dernier Dodge utilise les mêmes couleurs."
+  },
+  "es": {
+    "Dodge-Toleranz": "Tolerancia Dodge",
+    "Dodge im Zielbereich": "Dodge en el objetivo",
+    "Dodge knapp daneben": "Dodge cerca del objetivo",
+    "Dodge außerhalb des Zielbereichs": "Dodge fuera del objetivo",
+    "Cancel-Abweichung (°) · nur Hinweis": "Tolerancia angular Cancel (°) · solo aviso",
+    "Cancel-Stick gerader nach hinten ziehen (nur Hinweis).": "Tira del stick más recto hacia atrás (solo aviso).",
+    "Zielzonen-Hinweis": "Verde: en el objetivo. Amarillo: cerca. Fuera: fuera del objetivo. El último Dodge usa los mismos colores."
+  },
+  "pt-BR": {
+    "Dodge-Toleranz": "Tolerância Dodge",
+    "Dodge im Zielbereich": "Dodge no alvo",
+    "Dodge knapp daneben": "Dodge perto do alvo",
+    "Dodge außerhalb des Zielbereichs": "Dodge fora do alvo",
+    "Cancel-Abweichung (°) · nur Hinweis": "Tolerância angular Cancel (°) · apenas dica",
+    "Cancel-Stick gerader nach hinten ziehen (nur Hinweis).": "Puxe o analógico mais reto para trás (apenas dica).",
+    "Zielzonen-Hinweis": "Verde: no alvo. Amarelo: perto. Fora: fora do alvo. O último Dodge usa as mesmas cores."
+  },
+  "it": {
+    "Dodge-Toleranz": "Tolleranza Dodge",
+    "Dodge im Zielbereich": "Dodge nel bersaglio",
+    "Dodge knapp daneben": "Dodge vicino al bersaglio",
+    "Dodge außerhalb des Zielbereichs": "Dodge fuori bersaglio",
+    "Cancel-Abweichung (°) · nur Hinweis": "Tolleranza angolo Cancel (°) · solo consiglio",
+    "Cancel-Stick gerader nach hinten ziehen (nur Hinweis).": "Porta lo stick più dritto indietro (solo consiglio).",
+    "Zielzonen-Hinweis": "Verde: nel bersaglio. Giallo: vicino. Fuori: fuori bersaglio. L’ultimo Dodge usa gli stessi colori."
+  },
+  "ar": {
+    "Dodge-Toleranz": "سماحية Dodge",
+    "Dodge im Zielbereich": "Dodge ضمن الهدف",
+    "Dodge knapp daneben": "Dodge قريب من الهدف",
+    "Dodge außerhalb des Zielbereichs": "Dodge خارج الهدف",
+    "Cancel-Abweichung (°) · nur Hinweis": "سماحية زاوية Cancel (°) · للتوجيه فقط",
+    "Cancel-Stick gerader nach hinten ziehen (nur Hinweis).": "اسحب العصا للخلف بشكل أكثر استقامة (للتوجيه فقط).",
+    "Zielzonen-Hinweis": "الأخضر: ضمن الهدف. الأصفر: قريب. خارج المناطق: خارج الهدف. تستخدم علامة آخر Dodge الألوان نفسها."
+  },
+  "nl": {
+    "Dodge-Toleranz": "Dodge-tolerantie",
+    "Dodge im Zielbereich": "Dodge op doel",
+    "Dodge knapp daneben": "Dodge dicht bij doel",
+    "Dodge außerhalb des Zielbereichs": "Dodge buiten doel",
+    "Cancel-Abweichung (°) · nur Hinweis": "Cancel-hoektolerantie (°) · alleen advies",
+    "Cancel-Stick gerader nach hinten ziehen (nur Hinweis).": "Trek de stick rechter naar achteren (alleen advies).",
+    "Zielzonen-Hinweis": "Groen: op doel. Geel: dichtbij. Buiten de zones: buiten doel. De laatste Dodge gebruikt dezelfde kleuren."
+  },
+  "pl": {
+    "Dodge-Toleranz": "Tolerancja Dodge",
+    "Dodge im Zielbereich": "Dodge w zakresie",
+    "Dodge knapp daneben": "Dodge blisko celu",
+    "Dodge außerhalb des Zielbereichs": "Dodge poza celem",
+    "Cancel-Abweichung (°) · nur Hinweis": "Tolerancja kąta Cancel (°) · tylko wskazówka",
+    "Cancel-Stick gerader nach hinten ziehen (nur Hinweis).": "Pociągnij drążek bardziej prosto do tyłu (tylko wskazówka).",
+    "Zielzonen-Hinweis": "Zielony: w celu. Żółty: blisko. Poza strefami: poza celem. Ostatni Dodge używa tych samych kolorów."
+  },
+  "tr": {
+    "Dodge-Toleranz": "Dodge toleransı",
+    "Dodge im Zielbereich": "Dodge hedefte",
+    "Dodge knapp daneben": "Dodge hedefe yakın",
+    "Dodge außerhalb des Zielbereichs": "Dodge hedef dışında",
+    "Cancel-Abweichung (°) · nur Hinweis": "Cancel açı toleransı (°) · yalnızca öneri",
+    "Cancel-Stick gerader nach hinten ziehen (nur Hinweis).": "Çubuğu daha düz geriye çek (yalnızca öneri).",
+    "Zielzonen-Hinweis": "Yeşil: hedefte. Sarı: yakın. Bölgelerin dışı: hedef dışında. Son Dodge işareti aynı renkleri kullanır."
+  }
+})) Object.assign(I18N[lang],entries);
+
 </script>
 <script>'use strict';
 let language='en';try{const savedLang=localStorage.getItem('speedflip-lab-language');if(Object.hasOwn(I18N,savedLang))language=savedLang}catch(e){}
@@ -1978,18 +2052,25 @@ function renderFeedback(){document.getElementById('feedback').textContent=(feedb
 function applyStaticLanguage(){document.documentElement.lang=language;document.documentElement.dir=language==='ar'?'rtl':'ltr';document.getElementById('language').value=language;document.getElementById('language').setAttribute('aria-label',t('Sprache'));for(const el of document.querySelectorAll('[data-i18n]'))el.textContent=t(el.dataset.i18n);for(const el of document.querySelectorAll('[data-i18n-aria]'))el.setAttribute('aria-label',t(el.dataset.i18nAria));}
 
 const $=id=>document.getElementById(id), clamp=(n,a,b)=>Math.max(a,Math.min(b,n)), rad=d=>d*Math.PI/180, deg=r=>r*180/Math.PI, angle=(x,y)=>deg(Math.atan2(x,-y)), rearAngle=(x,y)=>Math.abs(deg(Math.atan2(x,y))), mag=(x,y)=>Math.hypot(x,y), fmt=(v,u='')=>v==null?'—':`${Math.round(v)}${u}`, signed=v=>v==null?'—':`${Math.round(v)}°`;
-const defaults={mode:'free',side:'both',jump:0,boost:1,gas:7,resetButton:-1,axisX:0,axisY:1,dead:.05,dodge:.5,amin:20,amax:30,cmax:50,cy:.75,ca:25,jmin:350,jmax:500,hmax:100,gmax:150};let cfg={...defaults};let offsets={x:0,y:0};try{const saved=JSON.parse(localStorage.getItem('speedflip-lab-v1')||'null');if(saved){for(const k of Object.keys(defaults))if(k in saved)cfg[k]=saved[k]}}catch(e){}
+const defaults={mode:'free',side:'both',jump:0,boost:1,gas:7,resetButton:-1,axisX:0,axisY:1,dead:.05,dodge:.5,amin:22,amax:38,cmax:50,cy:.8,ca:25,jmin:458,jmax:583,hmax:100,gmax:150};const TARGET_REVISION=2;
+function loadConfig(saved){const c={...defaults};if(!saved||typeof saved!=='object')return c;for(const k of Object.keys(defaults))if(k in saved)c[k]=saved[k];if((saved.targetRevision??0)<TARGET_REVISION){if(c.amin===20&&c.amax===30){c.amin=defaults.amin;c.amax=defaults.amax}if(c.jmin===350&&c.jmax===500){c.jmin=defaults.jmin;c.jmax=defaults.jmax}if(c.cy===.75)c.cy=defaults.cy}return c}
+let cfg={...defaults};let offsets={x:0,y:0};try{const saved=JSON.parse(localStorage.getItem('speedflip-lab-v1')||'null');cfg=loadConfig(saved);if(saved&&(saved.targetRevision??0)<TARGET_REVISION)localStorage.setItem('speedflip-lab-v1',JSON.stringify({...cfg,targetRevision:TARGET_REVISION}))}catch(e){}
 const bindingKeys=['jump','boost','gas','resetButton'];
 const resetConflict=c=>c.resetButton>=0&&['jump','boost','gas'].some(k=>c[k]===c.resetButton);
 if(resetConflict(cfg))cfg.resetButton=-1;
 const names=['Cross / A','Circle / B','Square / X','Triangle / Y','L1 / LB','R1 / RB','L2 / LT','R2 / RT','Share / Back','Options / Start','L3 / LS','R3 / RS','D-Pad ↑','D-Pad ↓','D-Pad ←','D-Pad →','PS / Home','Touchpad'];
 for(const key of bindingKeys)for(let i=0;i<32;i++){const o=document.createElement('option');o.value=i;o.textContent=`${i}: ${names[i]||t('Button {index}',{index:i})}`;$(key).append(o)}
-function save(){try{localStorage.setItem('speedflip-lab-v1',JSON.stringify(cfg))}catch(e){}}
+function save(){try{localStorage.setItem('speedflip-lab-v1',JSON.stringify({...cfg,targetRevision:TARGET_REVISION}))}catch(e){}}
 function setInputs(){for(const k of Object.keys(defaults))$(k).value=cfg[k];$('modeBadge').textContent=cfg.mode==='free'?t('Freies Training'):'Kickoff';drawZones()}
 function readSettings(){let next={};for(const k of Object.keys(defaults)){const el=$(k);let v=typeof defaults[k]==='number'?Number(el.value):el.value;if(el.value===''||!Number.isFinite(v)&&typeof defaults[k]==='number')v=defaults[k];if(el.type==='number')v=clamp(v,Number(el.min),Number(el.max));next[k]=v}next.amin=Math.min(next.amin,next.amax-1);next.jmin=Math.min(next.jmin,next.jmax-1);const conflict=resetConflict(next);if(conflict)next.resetButton=-1;cfg=next;save();setInputs();if(conflict)message('mappingNote','Reset muss eine andere Taste als Jump, Boost und Gas sein.');resetDown=!!pad&&button(pad,cfg.resetButton);resetAttempt('Einstellungen aktualisiert.')}
 const point=(a,r)=>[170+Math.sin(rad(a))*r,170-Math.cos(rad(a))*r];function sector(a,b,inner,outer){const p=point(a,outer),q=point(b,outer),s=point(b,inner),t=point(a,inner);return `M${p} A${outer},${outer} 0 0 1 ${q} L${s} A${inner},${inner} 0 0 0 ${t} Z`}
-function drawZones(){let out='';for(const [a,b] of [[-cfg.amax,-cfg.amin],[cfg.amin,cfg.amax]]){if(cfg.side==='left'&&a>=0||cfg.side==='right'&&a<0)continue;out+=`<path d="${sector(a,b,cfg.dodge*145,145)}" fill="#54d7f0" fill-opacity=".32" stroke="#54d7f0"/>`} // Cancel region = intersection of rear cone and Y threshold
-const limit=Math.min(cfg.ca,deg(Math.acos(cfg.cy)));let ps=[];for(let i=0;i<=40;i++)ps.push(point(180-limit+2*limit*i/40,145));for(let i=40;i>=0;i--){let a=180-limit+2*limit*i/40;ps.push(point(a,145*cfg.cy/Math.cos(rad(a-180))))}out+=`<path d="M${ps.join(' L')} Z" fill="#57e4a8" fill-opacity=".28" stroke="#57e4a8"/>`;$('zones').innerHTML=out;$('deadCircle').setAttribute('r',cfg.dead*145);$('dodgeCircle').setAttribute('r',cfg.dodge*145)}
+// Use the same boundaries for scoring and visual target zones.
+function dodgeBounds(c){return {low:Math.max(1,c.amin-7),high:Math.min(89,c.amax+7)}}
+function dodgeGrade(a,c,valid=true){if(!valid||a===null||!Number.isFinite(a)||a===0||(c.side==='left'&&a>=0)||(c.side==='right'&&a<=0))return 'bad';const v=Math.abs(a),{low,high}=dodgeBounds(c),eps=1e-8;return v>=c.amin-eps&&v<=c.amax+eps?'good':v>=low-eps&&v<=high+eps?'warn':'bad'}
+function drawZones(){let out='';const {low,high}=dodgeBounds(cfg);for(const dir of [-1,1]){if(cfg.side==='left'&&dir>0||cfg.side==='right'&&dir<0)continue;for(const [a,b,color] of [[low,cfg.amin,'#ffd078'],[cfg.amin,cfg.amax,'#57e4a8'],[cfg.amax,high,'#ffd078']]){if(b<=a)continue;const from=Math.min(dir*a,dir*b),to=Math.max(dir*a,dir*b);out+=`<path d="${sector(from,to,cfg.dodge*145,145)}" fill="${color}" fill-opacity=".32" stroke="${color}"/>`}}
+ // Cancel timing uses rear Y only. Sideways deviation is coaching feedback.
+ const y=170+145*cfg.cy,x=Math.sqrt(Math.max(0,145*145-(y-170)**2));if(x>0)out+=`<path d="M${170-x} ${y} L${170+x} ${y} A145 145 0 0 1 ${170-x} ${y} Z" fill="#57e4a8" fill-opacity=".28" stroke="#57e4a8"/>`;
+ $('zones').innerHTML=out;$('deadCircle').setAttribute('r',cfg.dead*145);$('dodgeCircle').setAttribute('r',cfg.dodge*145)}
 // A gap is an observed release interval, not a count of browser polls.
 // A gas-first kickoff may start up to 20 ms before boost; later gaps <=12 ms are ignored.
 const BOOST_START_GRACE_MS=20, BOOST_GAP_TOLERANCE_MS=12;
@@ -2040,16 +2121,16 @@ const elapsed=s.t-a.dodge, rearThreshold=Math.min(this.c.cy,Math.max(this.c.dead
 if(mag(a.dx,a.dy)<this.c.dodge&&elapsed<=24&&s.y<0&&mag(s.x,s.y)>=this.c.dodge)a.nearDodge=true;
 if(s.y<rearThreshold)a.rearArmed=true;
 if(a.rearArmed&&elapsed<=500&&s.y>=rearThreshold&&a.rear===null)a.rear={t:s.t,x:s.x,y:s.y};
-if(a.rearArmed&&elapsed<=500&&s.y>=this.c.cy&&rearAngle(s.x,s.y)<=this.c.ca){a.cancel=s.t;a.cx=s.x;a.cy=s.y;a.cancelQualified=a.validDodge;this.finish(s);return}
+if(a.rearArmed&&elapsed<=500&&s.y>=this.c.cy){a.cancel=s.t;a.cx=s.x;a.cy=s.y;a.cancelQualified=a.validDodge;this.finish(s);return}
 if(elapsed>=500){if(a.rear){a.cancel=a.rear.t;a.cx=a.rear.x;a.cy=a.rear.y}this.finish(s,'Kein gültiger Flip Cancel: hintere Zielzone nicht erreicht.')}
 }}
 }
-function result(a){const c=a.config, d=a.angle===null?null:Math.abs(a.angle), cancel=a.cancel===null||a.dodge===null?null:a.cancel-a.dodge, first=a.mode==='kickoff'&&a.startKnown&&a.j1!==null?a.j1-a.start:null, hold=a.release===null||a.j1===null?null:a.release-a.j1, gap=a.dodge===null||a.j1===null?null:a.dodge-a.j1;const side=a.angle!==null&&(c.side==='both'||(c.side==='left'?a.angle<0:a.angle>0));const grade=(v,ok,near)=>v===null?'bad':ok(v)?'good':near(v)?'warn':'bad';const g={angle:a.validDodge?grade(d,v=>side&&v>=c.amin-1e-8&&v<=c.amax+1e-8,v=>side&&v>=Math.max(1,c.amin-10)&&v<=c.amax+15&&v<90):'bad',cancel:a.cancelQualified?grade(cancel,v=>v<=c.cmax,v=>v<=c.cmax+25):'bad',first:a.mode==='free'||!a.startKnown?'':grade(first,v=>v>=c.jmin&&v<=c.jmax,v=>v>=Math.max(0,c.jmin-100)&&v<=c.jmax+100),hold:grade(hold,v=>v<=c.hmax,v=>v<=c.hmax+50),gap:grade(gap,v=>v<=c.gmax,v=>v<=c.gmax+100),boost:a.boostGap?'warn':'good'};if(a.uncertain){for(const key of ['cancel','first','hold','gap'])if(g[key]==='good')g[key]='warn'}let core=[g.angle,g.cancel,g.hold,g.gap,...(a.mode==='kickoff'&&a.startKnown?[g.first]:[])];return {angle:a.angle,cancel,first,hold,gap,g,pass:!a.reason&&!a.uncertain&&core.every(v=>v==='good'),reason:a.reason,cancelQualified:a.cancelQualified,uncertain:a.uncertain,nearDodge:a.nearDodge,boostGap:a.boostGap,boostGapCount:a.boostGapCount,boostGapMs:a.boostGapMs,mode:a.mode}}
+function result(a){const c=a.config, cancel=a.cancel===null||a.dodge===null?null:a.cancel-a.dodge, first=a.mode==='kickoff'&&a.startKnown&&a.j1!==null?a.j1-a.start:null, hold=a.release===null||a.j1===null?null:a.release-a.j1, gap=a.dodge===null||a.j1===null?null:a.dodge-a.j1;const grade=(v,ok,near)=>v===null?'bad':ok(v)?'good':near(v)?'warn':'bad';const g={angle:dodgeGrade(a.angle,c,a.validDodge),cancel:a.cancelQualified?grade(cancel,v=>v<=c.cmax,v=>v<=c.cmax+25):'bad',first:a.mode==='free'||!a.startKnown?'':grade(first,v=>v>=c.jmin&&v<=c.jmax,v=>v>=Math.max(0,c.jmin-42)&&v<=c.jmax+42),hold:grade(hold,v=>v<=c.hmax,v=>v<=c.hmax+50),gap:grade(gap,v=>v<=c.gmax,v=>v<=c.gmax+100),boost:a.boostGap?'warn':'good'};if(a.uncertain){for(const key of ['cancel','first','hold','gap'])if(g[key]==='good')g[key]='warn'}let core=[g.angle,g.cancel,g.hold,g.gap,...(a.mode==='kickoff'&&a.startKnown?[g.first]:[])];return {angle:a.angle,cancel,first,hold,gap,g,pass:!a.reason&&!a.uncertain&&core.every(v=>v==='good'),reason:a.reason,cancelQualified:a.cancelQualified,uncertain:a.uncertain,nearDodge:a.nearDodge,boostGap:a.boostGap,boostGapCount:a.boostGapCount,boostGapMs:a.boostGapMs,mode:a.mode}}
 let history=[],last=null,lastA=null,engine=new Engine(cfg,onComplete),phaseOverride='',pad=null,padKey='',learning=null,learnPrev=[],latest={t:0,x:0,y:0,jump:false,boost:false,gas:false},trail=[],polls=0,pollHz=0,pollStart=performance.now(),pollGap=0,lastPoll=0,stampLast=null,stampChanges=0,resetDown=false,phaseCache='',demoActive=false,demoId=0;
-function onComplete(a){lastA=a;last=result(a);if(!demoActive){history.push({...last,n:history.length+1,at:new Date().toISOString()});renderHistory()}drawChart(a);mark('dodgeMark',a.dx,a.dy);mark('cancelMark',a.cx,a.cy);renderMetrics(last,a.config);let notes=[];if(last.reason)notes.push(last.reason);if(last.nearDodge)notes.push('Stick erreichte die Dodge-Deadzone nahe am zweiten Sprung, aber nicht beim gemessenen Tastendruck.');if(last.cancel!==null&&!last.cancelQualified)notes.push('Rückwärtsbewegung gemessen, aber kein gültiger Flip Cancel.');if(last.uncertain)notes.push('Große Abfragelücke: Zeitmessung möglicherweise ungenau.');if(last.g.angle!=='good'&&last.angle!==null&&!a.dodgeReason)notes.push(Math.abs(last.angle)<a.config.amin?'Dodge etwas diagonaler ausführen.':Math.abs(last.angle)>a.config.amax?'Dodge näher an der Vorwärtsachse ausführen.':'Gewählte Flip-Richtung prüfen.');if(last.g.cancel!=='good'&&!last.reason)notes.push('Stick schneller und möglichst gerade nach hinten ziehen.');if(a.mode==='kickoff'&&!a.startKnown)notes.push('Kein neuer Startimpuls: First-Jump-Zeit nicht bewertet.');if(last.g.first&&last.g.first!=='good')notes.push(last.first!==null&&last.first<a.config.jmin?'Ersten Sprung etwas später auslösen.':'Ersten Sprung früher auslösen.');if(last.g.hold!=='good')notes.push('Erste Sprungtaste kürzer halten.');if(last.g.gap!=='good')notes.push('Zweiten Sprung schneller auslösen.');if(last.boostGap)notes.push('Boost war nicht durchgehend gedrückt.');feedbackDemo=demoActive;feedbackKeys=[...(last.pass?['Alle bewerteten Eingaben im grünen Bereich.']:[]),...(notes.length?notes:['Saubere Eingabesequenz.'])];renderFeedback();}
+function onComplete(a){lastA=a;last=result(a);if(!demoActive){history.push({...last,n:history.length+1,at:new Date().toISOString()});renderHistory()}drawChart(a);mark('dodgeMark',a.dx,a.dy);$('dodgeMark').setAttribute('fill',({good:'#57e4a8',warn:'#ffd078',bad:'#ff7788'})[last.g.angle]);mark('cancelMark',a.cx,a.cy);renderMetrics(last,a.config);let notes=[];if(last.reason)notes.push(last.reason);if(last.nearDodge)notes.push('Stick erreichte die Dodge-Deadzone nahe am zweiten Sprung, aber nicht beim gemessenen Tastendruck.');if(last.cancel!==null&&!last.cancelQualified)notes.push('Rückwärtsbewegung gemessen, aber kein gültiger Flip Cancel.');if(last.uncertain)notes.push('Große Abfragelücke: Zeitmessung möglicherweise ungenau.');if(last.g.angle!=='good'&&last.angle!==null&&!a.dodgeReason)notes.push(Math.abs(last.angle)<a.config.amin?'Dodge etwas diagonaler ausführen.':Math.abs(last.angle)>a.config.amax?'Dodge näher an der Vorwärtsachse ausführen.':'Gewählte Flip-Richtung prüfen.');if(last.g.cancel!=='good'&&!last.reason)notes.push('Stick schneller und möglichst gerade nach hinten ziehen.');if(last.cancelQualified&&rearAngle(a.cx,a.cy)>a.config.ca)notes.push('Cancel-Stick gerader nach hinten ziehen (nur Hinweis).');if(a.mode==='kickoff'&&!a.startKnown)notes.push('Kein neuer Startimpuls: First-Jump-Zeit nicht bewertet.');if(last.g.first&&last.g.first!=='good')notes.push(last.first!==null&&last.first<a.config.jmin?'Ersten Sprung etwas später auslösen.':'Ersten Sprung früher auslösen.');if(last.g.hold!=='good')notes.push('Erste Sprungtaste kürzer halten.');if(last.g.gap!=='good')notes.push('Zweiten Sprung schneller auslösen.');if(last.boostGap)notes.push('Boost war nicht durchgehend gedrückt.');feedbackDemo=demoActive;feedbackKeys=[...(last.pass?['Alle bewerteten Eingaben im grünen Bereich.']:[]),...(notes.length?notes:['Saubere Eingabesequenz.'])];renderFeedback();}
 function resetAttempt(msg='',keepResult=false){demoId++;demoActive=false;engine=new Engine(cfg,onComplete);phaseOverride=msg;trail=[];if(!keepResult){last=null;lastA=null;renderMetrics(null,cfg);drawChart(null);mark('dodgeMark',null,null);mark('cancelMark',null,null);feedbackDemo=false;feedbackKeys=[msg||'Die Messwerte erscheinen automatisch nach deinem Versuch.'];renderFeedback()}renderPhase()}
 function mark(id,x,y){const el=$(id);if(x==null||y==null){el.setAttribute('visibility','hidden');return}el.setAttribute('visibility','visible');el.setAttribute('cx',170+x*145);el.setAttribute('cy',170+y*145)}
-function renderMetrics(r,c){const data=[['Dodge Angle',r?signed(r.angle):'—',`${c.amin}–${c.amax}° ${t('links / rechts')}`,'angle'],['Flip Cancel',r?fmt(r.cancel,' ms'):'—',r&&r.cancel!==null&&!r.cancelQualified?t('Rückwärtsbewegung gemessen, aber kein gültiger Flip Cancel.'):`≤ ${c.cmax} ms`,'cancel'],['First Jump · ab Start',r?fmt(r.first,' ms'):'—',c.mode==='free'?t('Nur im Kickoff-Modus'):r&&r.first===null&&!r.g.first?t('Kein neuer Startimpuls: First-Jump-Zeit nicht bewertet.'):`${c.jmin}–${c.jmax} ms`,'first'],['First Jump · Hold',r?fmt(r.hold,' ms'):'—',`≤ ${c.hmax} ms`,'hold'],['Jump 1 → Dodge',r?fmt(r.gap,' ms'):'—',`≤ ${c.gmax} ms (${t('Übungsziel')})`,'gap'],['Boost',r?(r.boostGap?`${t('Lücke')} (${fmt(r.boostGapMs,' ms')})`:t('Gehalten')):'—',r&&r.boostGap?`${t('Unterbrechungen: {count} (geschätzt)',{count:r.boostGapCount})} · ${t('Boost bis Cancel / Versuchsende · nur Hinweis')}`:t('Boost bis Cancel / Versuchsende · nur Hinweis'),'boost']];$('metrics').innerHTML=data.map(([label,value,target,key])=>`<div class="metric ${r?r.g[key]:''}"><div class="label">${t(label)}</div><div class="value">${value}</div><div class="target">${t(target)}</div></div>`).join('')}
+function renderMetrics(r,c){const data=[['Dodge Angle',r?signed(r.angle):'—',`${c.amin}–${c.amax}° ${t('links / rechts')} · ${t('Dodge-Toleranz')}: ${dodgeBounds(c).low}–${dodgeBounds(c).high}°${r?' · '+t(({good:'Dodge im Zielbereich',warn:'Dodge knapp daneben',bad:'Dodge außerhalb des Zielbereichs'})[r.g.angle]):''}`,'angle'],['Flip Cancel',r?fmt(r.cancel,' ms'):'—',r&&r.cancel!==null&&!r.cancelQualified?t('Rückwärtsbewegung gemessen, aber kein gültiger Flip Cancel.'):`≤ ${c.cmax} ms`,'cancel'],['First Jump · ab Start',r?fmt(r.first,' ms'):'—',c.mode==='free'?t('Nur im Kickoff-Modus'):r&&r.first===null&&!r.g.first?t('Kein neuer Startimpuls: First-Jump-Zeit nicht bewertet.'):`${c.jmin}–${c.jmax} ms`,'first'],['First Jump · Hold',r?fmt(r.hold,' ms'):'—',`≤ ${c.hmax} ms`,'hold'],['Jump 1 → Dodge',r?fmt(r.gap,' ms'):'—',`≤ ${c.gmax} ms (${t('Übungsziel')})`,'gap'],['Boost',r?(r.boostGap?`${t('Lücke')} (${fmt(r.boostGapMs,' ms')})`:t('Gehalten')):'—',r&&r.boostGap?`${t('Unterbrechungen: {count} (geschätzt)',{count:r.boostGapCount})} · ${t('Boost bis Cancel / Versuchsende · nur Hinweis')}`:t('Boost bis Cancel / Versuchsende · nur Hinweis'),'boost']];$('metrics').innerHTML=data.map(([label,value,target,key])=>`<div class="metric ${r?r.g[key]:''}"><div class="label">${t(label)}</div><div class="value">${value}</div><div class="target">${t(target)}</div></div>`).join('')}
 function renderPhase(){let state=engine.state, title,desc;switch(state){case 'ready':title='Bereit';desc=engine.block?'Sprungtaste loslassen. Gas und Boost dürfen gehalten bleiben.':cfg.mode==='free'?'Ersten Sprung drücken, dann diagonal dodgen.':'Boost oder Gas drücken oder bei gehaltenem Gas/Boost direkt springen.';break;case 'approach':title='Anfahrt';desc='Ersten Sprung im Zielzeitfenster drücken.';break;case 'jump':title='Jump 1 erkannt';desc='Loslassen, Stick diagonal nach vorne, erneut Jump drücken.';break;case 'cancel':title=engine.a?.validDodge?'Dodge erkannt':'Zweiter Sprung erkannt';desc=engine.a?.validDodge?'Sofort den Stick möglichst gerade nach hinten ziehen.':'Stick nach hinten ziehen. Die Eingabe wird auch bei einem ungültigen Dodge gemessen.';break;case 'done':title=last&&last.pass?'Grüner Versuch':'Versuch beendet';desc='Sprungtaste loslassen. Der nächste Versuch wird automatisch erkannt.';break}const titleText=(demoActive?'Demo · ':'')+t(title),descText=t(learning?'Gewünschte Controller-Taste drücken.':phaseOverride||desc),cache=JSON.stringify([state,titleText,descText]);if(cache===phaseCache)return;phaseCache=cache;$('phaseTitle').textContent=titleText;$('phaseText').textContent=descText;const step={ready:0,approach:0,jump:1,cancel:2,done:3}[state];[...$('steps').children].forEach((el,i)=>el.className='step '+(i<step?'done':i===step?'active':''))}
 function renderHistory(){const n=history.length,good=history.filter(r=>r.pass).length,best=history.filter(r=>r.cancelQualified&&!r.uncertain&&r.cancel!==null).map(r=>r.cancel);$('count').textContent=n;$('rate').textContent=n?Math.round(good/n*100)+'%':'—';$('best').textContent=best.length?fmt(Math.min(...best),' ms'):'—';$('history').innerHTML=history.slice(-12).reverse().map(r=>`<tr><td>${r.n}</td><td class="${r.g.angle}">${signed(r.angle)}</td><td class="${r.g.cancel}">${fmt(r.cancel,' ms')}</td><td class="${r.g.first}">${fmt(r.first,' ms')}</td><td class="${r.g.hold}">${fmt(r.hold,' ms')}</td><td class="${r.g.gap}">${fmt(r.gap,' ms')}</td><td class="${r.pass?'good':'warn'}">${t(r.pass?'Grün':'Üben')}</td></tr>`).join('')||`<tr><td colspan="7" class="muted">${t('Noch keine Versuche.')}</td></tr>`}
 function drawChart(a){const el=$('chart');let out='<g stroke="#29384b" stroke-width="1"><path d="M40 20V180H520 M40 70H520 M40 120H520"/></g><g fill="#9cacc1" font-size="10"><text x="8" y="24">+1</text><text x="16" y="74">0</text><text x="8" y="124">−1</text><text x="5" y="148">J</text><text x="5" y="170">B</text></g>';if(!a){el.innerHTML=out+`<text x="280" y="100" fill="#9cacc1" text-anchor="middle" font-size="13">${t('Noch keine Eingabesequenz')}</text>`;return}let t0=a.trace[0].t,t1=Math.max(t0+150,a.trace.at(-1).t),map=t=>40+(t-t0)/(t1-t0)*480;for(const [k,col] of [['x','#54d7f0'],['y','#b397ff'],['jump','#ffd078'],['boost','#57e4a8']]){const path=a.trace.map((s,i)=>`${i?'L':'M'}${map(s.t).toFixed(2)},${k==='jump'?(s.jump?135:150):k==='boost'?(s.boost?157:172):70-s[k]*50}`).join(' ');out+=`<path d="${path}" fill="none" stroke="${col}" stroke-width="1.7"/>`}let mi=0;for(const [t,name] of [[a.j1,'J1'],[a.dodge,'D'],[a.cancel,'C']])if(t!==null){let x=map(t);out+=`<path d="M${x} 12V180" stroke="#a8b7cc" stroke-dasharray="3 4" opacity=".7"/><text x="${clamp(x,50,510)}" y="${11+mi++%2*12}" fill="#eaf4ff" font-size="10" text-anchor="middle">${name}</text>`}for(let i=0;i<=4;i++){let t=t0+(t1-t0)*i/4;out+=`<text x="${map(t)}" y="202" fill="#9cacc1" font-size="10" text-anchor="middle">${Math.round(t-a.start)} ms</text>`}el.innerHTML=out}
