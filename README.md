@@ -20,6 +20,8 @@ Speedflip Lab only reads controller inputs through the browser's Gamepad API. It
 - Trainer and learning lab available in all 10 languages
 - Embedded YouTube tutorial in enhanced privacy mode (loads automatically; playback starts on request). The player connects to YouTube/Google; see the website’s privacy notice.
 
+Default training targets for classic diagonal speedflips: 22–38° dodge angle (yellow tolerance: 15–22° / 38–45°), cancel within 50 ms, and approximate kickoff first jump at 458–583 ms. Targets are adjustable and measure browser inputs, not in-game physics. See [training target rationale](DEVELOPMENT.md#training-targets).
+
 ## Offline trainer
 
 [Open or save the standalone offline HTML](https://rotzbube.github.io/speedflip-lab/offline.html), or use the **Download offline trainer** link on the website. Save the file locally and open it in a compatible desktop browser (Chrome or Edge recommended). The offline file includes the same trainer, translations and settings logic, but no learning lab, 3D asset, embedded video or analytics. No additional files or internet connection are required for practice. Browser and controller support can vary.
