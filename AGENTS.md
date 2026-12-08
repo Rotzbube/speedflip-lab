@@ -1,0 +1,24 @@
+# Speedflip Lab — development guidance
+
+## Workflow
+- Treat the repository as the source of truth. Inspect the current branch and relevant files before editing; do not reconstruct the website from chat history.
+- Work on a separate branch and provide a reviewable diff or pull request. Do not merge to main or deploy without the maintainer's approval.
+- Keep changes narrowly scoped. Avoid dumping complete source files, large translation dictionaries, or binary model data into task messages. Use targeted searches and scripted edits where possible.
+- Report actual checks performed, remaining limitations, and changed files.
+
+## Current site
+- Static GitHub Pages site; index.html currently includes HTML, CSS, JavaScript and translations.
+- Preserve the existing downloadable, self-contained offline HTML experience documented in README.md. If modularizing, keep an equivalent offline build and test both online and offline variants.
+- Preserve controller detection, live stick visualization, speedflip angle/cancel/first-jump analysis, practice modes, settings, statistics and existing translations unless explicitly requested.
+- Keep analytics behavior and privacy controls unchanged unless explicitly requested.
+- Maintain GitHub Pages compatibility with the /speedflip-lab/ subpath and relative asset URLs.
+
+## Graphics and animation
+- For Octane artwork or 3D assets, use only assets with verified permission for redistribution and record provenance/licensing. Keep large assets separate from authored source where possible, with an appropriate offline packaging strategy.
+- Preserve working speedflip animation timing and behavior unless the task specifically changes it. Verify the landing is visible before the end of the scroll sequence when working on the scrolling animation.
+- Do not silently substitute a different vehicle or claim that a model has been integrated without verifying its presence and rendering.
+
+## Verification
+- Check JavaScript syntax, relevant HTML and asset paths, and inspect the resulting diff.
+- For UI changes, test the affected behavior in a browser (desktop, responsive layout and offline where applicable). Test with a real controller where available; otherwise disclose that hardware testing is outstanding.
+- Avoid unrelated rewrites and unnecessary dependencies. Update README.md when user-facing behavior or build instructions change.
