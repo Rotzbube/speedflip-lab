@@ -7,6 +7,7 @@ const rx=(v,a)=>[v[0],v[1]*Math.cos(a)-v[2]*Math.sin(a),v[1]*Math.sin(a)+v[2]*Ma
 // Source: https://sketchfab.com/3d-models/octane-rocket-league-car-9910f0a5d158425bbc7deb60c7a81f69
 const octaneSource=new URL('assets/octane.glb',document.baseURI).href;
 let importedOctane=null,octaneGL=null,modelFailed=false;
+let motionScaleCache=null;
 const octaneStatus=$l('lab-model-status');
 function parseOctane(buffer){
  const d=new DataView(buffer);if(d.byteLength<20||d.getUint32(0,true)!==0x46546c67||d.getUint32(4,true)!==2||d.getUint32(8,true)!==d.byteLength)throw Error('Not a valid GLB 2.0 file.');
@@ -43,17 +44,45 @@ function makeOctaneCanvas(model){
  function render(w,h,project,rotation,wire){if(surface.width!==w||surface.height!==h){surface.width=w;surface.height=h}ctx.clearRect(0,0,w,h);const out=[];for(const g of data){const pp=g.points.map(project);for(const f of g.faces){const p=f.q.map(k=>pp[k]),z=(p[0][2]+p[1][2]+p[2][2])/3;out.push({p,z,kind:g.kind,edge:f.edge,n:f.n})}}out.sort((a,b)=>a.z-b.z);for(const f of out){const p=f.p,[fill,edge]=colors[f.kind];const normal=[0,1,2].map(k=>rotation[k]*f.n[0]+rotation[k+3]*f.n[1]+rotation[k+6]*f.n[2]);const shade=.6+.4*Math.abs(normal[0]*-.36+normal[1]*.67+normal[2]*.63);const rgb=[1,3,5].map(k=>Math.round(parseInt(fill.slice(k,k+2),16)*shade));ctx.beginPath();ctx.moveTo(p[0][0],p[0][1]);ctx.lineTo(p[1][0],p[1][1]);ctx.lineTo(p[2][0],p[2][1]);ctx.closePath();ctx.fillStyle=`rgb(${rgb.join(',')})`;ctx.strokeStyle=ctx.fillStyle;ctx.lineWidth=.6;ctx.fill();ctx.stroke();ctx.beginPath();for(let k=0;k<3;k++)if(f.edge[k]){ctx.moveTo(p[k][0],p[k][1]);ctx.lineTo(p[(k+1)%3][0],p[(k+1)%3][1])}ctx.strokeStyle=edge;ctx.globalAlpha=wire?.9:.45;ctx.lineWidth=wire?.8:.55;ctx.stroke();ctx.globalAlpha=1}return surface}
  return {render,dispose:()=>{}};
 }
-async function installOctane(buffer){const model=parseOctane(buffer);let renderer;try{renderer=makeOctaneGL(model)}catch(e){renderer=makeOctaneCanvas(model)}octaneGL?.dispose();importedOctane=model;octaneGL=renderer;modelFailed=false;octaneStatus.textContent='Octane · Jako / CC BY 4.0';$l('lab-model-retry').hidden=true;drawCar($l('lab-hero-car'),{pitch:.02,roll:.02,wire:true,yaw:-.83});render(pos)}
+async function installOctane(buffer){const model=parseOctane(buffer);let renderer;try{renderer=makeOctaneGL(model)}catch(e){renderer=makeOctaneCanvas(model)}octaneGL?.dispose();importedOctane=model;motionScaleCache=null;octaneGL=renderer;modelFailed=false;octaneStatus.textContent='Octane · Jako / CC BY 4.0';$l('lab-model-retry').hidden=true;drawCar($l('lab-hero-car'),{pitch:.02,roll:.02,wire:true,yaw:-.83});render(pos)}
 async function loadOctane(url){modelFailed=false;octaneStatus.textContent=labText('loading');try{const response=await fetch(url,{credentials:'omit',signal:AbortSignal.timeout(15000)});if(!response.ok)throw Error('HTTP '+response.status);await installOctane(await response.arrayBuffer());return true}catch(e){if(!importedOctane){modelFailed=true;octaneStatus.textContent=labText('unavailable');$l('lab-model-retry').hidden=false;drawCar($l('lab-hero-car'),{pitch:.02,roll:.02,wire:true,yaw:-.83});render(pos)}return false}}
 
 $l('lab-model-retry').addEventListener('click',()=>loadOctane(octaneSource));
 
+function motionPose(pos,dir){
+ // Schematic speedflip: the local X axis is the car's longitudinal axis.
+ // Cancel forward pitch early; keep the full longitudinal roll and only a slight diagonal heading.
+ const pitch=pos<.26?lerp(0,-.10,smooth(pos/.26)):pos<.43?lerp(-.10,-.32,smooth((pos-.26)/.17)):pos<.58?lerp(-.32,-.12,smooth((pos-.43)/.15)):pos<.78?lerp(-.12,-.07,smooth((pos-.58)/.20)):lerp(-.07,0,smooth((pos-.78)/.14));
+ const heading=dir*.10*smooth((pos-.26)/.17)*(1-smooth((pos-.70)/.22));
+ const roll=dir*2*Math.PI*smooth((pos-.29)/.63),lift=.42*Math.sin(clamp(pos/.94,0,1)*Math.PI);
+ return {pitch,roll,yaw:-.73+heading,lift};
+}
+// Fit once across the complete sequence in both directions. The scale never depends on the current frame.
+function fitMotionScale(w,h){
+ const base=Math.min(w*.119,h*.19);
+ if(!importedOctane)return base;
+ if(motionScaleCache?.model===importedOctane&&motionScaleCache.w===w&&motionScaleCache.h===h)return motionScaleCache.scale;
+ const cy=h*.68,margin=22,cameraTilt=.30,{min,max}=importedOctane.bounds,verts=importedOctane.all;
+ let scale=base;
+ for(const dir of [-1,1])for(let i=0;i<=240;i++){
+  const {pitch,roll,yaw,lift}=motionPose(i/240,dir);
+  const sp=Math.sin(pitch),cp=Math.cos(pitch),cr=Math.cos(roll),sr=Math.sin(roll);
+  let bottom=Infinity;
+  for(const v of verts)bottom=Math.min(bottom,sp*v[0]+cp*(cr*(v[1]-.65)-sr*v[2]));
+  const vertical=-.66-bottom+lift;
+  for(const x of [min[0],max[0]])for(const y of [min[1],max[1]])for(const z of [min[2],max[2]]){
+   const q=rz(rx([x,y-.65,z],roll),pitch);q[1]+=vertical;
+   const p=rx(ry(q,yaw),cameraTilt);
+   if(Math.abs(p[0])>1e-6)scale=Math.min(scale,(w*.5-margin)/Math.abs(p[0]));
+   if(p[1]>1e-6)scale=Math.min(scale,(cy-margin)/p[1]);else if(p[1]<-1e-6)scale=Math.min(scale,(h-cy-margin)/-p[1]);
+  }
+ }
+ motionScaleCache={model:importedOctane,w,h,scale};return scale;
+}
 function drawCar(canvas,{pitch=0,roll=0,wire=false,yaw=-.73,lift=0,progress=0,mirror=-1}={}){
- const ctx=canvas.getContext('2d');if(!ctx)return;const w=canvas.width,h=canvas.height;ctx.clearRect(0,0,w,h);let scale=wire? Math.min(w*.157,h*.204):Math.min(w*.119,h*.19),cy=h*(wire?.58:.68); const cameraTilt=wire?.77:.30; const turn=v=>rz(rx([v[0],v[1]-.65,v[2]],roll),pitch); const bottom=wire?0:importedOctane?importedOctane.all.reduce((min,v)=>Math.min(min,turn(v)[1]),Infinity):0; const vertical=wire?0:-.66-bottom+lift;
+ const ctx=canvas.getContext('2d');if(!ctx)return;const w=canvas.width,h=canvas.height;ctx.clearRect(0,0,w,h);const scale=wire? Math.min(w*.157,h*.204):fitMotionScale(w,h),cy=h*(wire?.58:.68); const cameraTilt=wire?.77:.30; const turn=v=>rz(rx([v[0],v[1]-.65,v[2]],roll),pitch); const bottom=wire?0:importedOctane?importedOctane.all.reduce((min,v)=>Math.min(min,turn(v)[1]),Infinity):0; const vertical=wire?0:-.66-bottom+lift;
  const viewPoint=v=>{let q=turn(v);q[1]+=vertical;return rx(ry(q,yaw),cameraTilt)};
- // Keep the entire animated model inside the canvas, including during inverted poses.
- // Project the eight corners of the normalized mesh bounds; this conservatively contains every vertex.
- if(!wire&&importedOctane){const {min,max}=importedOctane.bounds;for(const x of [min[0],max[0]])for(const y of [min[1],max[1]])for(const z of [min[2],max[2]]){const q=viewPoint([x,y,z]);if(Math.abs(q[0])>1e-6)scale=Math.min(scale,(w*.5-18)/Math.abs(q[0]));if(q[1]>1e-6)scale=Math.min(scale,(cy-18)/q[1]);else if(q[1]<-1e-6)scale=Math.min(scale,(h-cy-18)/-q[1])}}
+
  const transform=v=>{const q=viewPoint(v);return [w*.5+q[0]*scale,cy-q[1]*scale,q[2]]};
  function line(points,color,thick=1,dash=[]){ctx.beginPath();points.forEach((v,i)=>{const a=transform(v);i?ctx.lineTo(a[0],a[1]):ctx.moveTo(a[0],a[1])});ctx.strokeStyle=color;ctx.lineWidth=thick;ctx.setLineDash(dash);ctx.stroke();ctx.setLineDash([])}
  if(!wire){ctx.strokeStyle='#28465e';ctx.lineWidth=1;for(let x=0;x<w;x+=40){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,h);ctx.stroke()}for(let y=0;y<h;y+=40){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.stroke()};ctx.fillStyle='#06101b77';ctx.beginPath();ctx.ellipse(w*.5,h*.87,w*.25,h*.045,0,0,Math.PI*2);ctx.fill()}
@@ -67,11 +96,7 @@ const slider=$l('lab-progress'), flow=$l('lab-flow'), lessons=[...document.query
 const labText=key=>{const code=$l('language').value;return LAB_STRINGS[code]?.[key]??LAB_STRINGS.en[key]??key};
 function lang(){for(const el of document.querySelectorAll('[data-lab]'))el.textContent=labText(el.dataset.lab);for(const el of document.querySelectorAll('[data-lab-aria]'))el.setAttribute('aria-label',labText(el.dataset.labAria));const iframe=$l('lab-video').querySelector('iframe');if(iframe)iframe.title=labText('videoAria');if(!importedOctane)octaneStatus.textContent=labText(modelFailed?'unavailable':'loading');$l('lab-play').textContent=labText(playing?'pause':'play');$l('lab-mirror').textContent=labText(dir===-1?'mirrorLeft':'mirrorRight');$l('lab-scroll').textContent=labText(scrollSync?'scrollOn':'scrollOff');$l('lab-current').textContent=labText(['s1Title','s2Title','s3Title','s4Title'][Math.max(0,lastPhase)]);drawCar($l('lab-hero-car'),{pitch:.02,roll:.02,wire:true,yaw:-.83});render(pos);}
 function render(p){pos=clamp(p,0,1);slider.value=Math.round(pos*1000);let phase=pos<.26?0:pos<.48?1:pos<.78?2:3;let dx=0,dy=0;if(pos>=.22&&pos<.36){let a=smooth((pos-.22)/.14);dx=dir*28*a;dy=-60*a}else if(pos>=.36&&pos<.46){dx=dir*28;dy=-60}else if(pos>=.46&&pos<.58){let a=smooth((pos-.46)/.12);dx=lerp(dir*28,0,a);dy=lerp(-60,65,a)}else if(pos>=.58&&pos<.84){dy=65}else if(pos>=.84){dy=65*(1-smooth((pos-.84)/.16))}
- // Schematic speedflip: the local X axis is the car's longitudinal axis.
- // Cancel forward pitch early; keep the full longitudinal roll and only a slight diagonal heading.
- const pitch=pos<.26?lerp(0,-.10,smooth(pos/.26)):pos<.43?lerp(-.10,-.32,smooth((pos-.26)/.17)):pos<.58?lerp(-.32,-.12,smooth((pos-.43)/.15)):pos<.78?lerp(-.12,-.07,smooth((pos-.58)/.20)):lerp(-.07,0,smooth((pos-.78)/.14));
- const heading=dir*.10*smooth((pos-.26)/.17)*(1-smooth((pos-.70)/.22));
- const roll=dir*2*Math.PI*smooth((pos-.29)/.63),lift=.42*Math.sin(clamp(pos/.94,0,1)*Math.PI);drawCar($l('lab-motion'),{pitch,roll,yaw:-.73+heading,lift,progress:pos,mirror:dir});
+ drawCar($l('lab-motion'),{...motionPose(pos,dir),progress:pos,mirror:dir});
  $l('lab-knob').setAttribute('transform',`translate(${dx*.34} ${dy*.34})`);$l('lab-dodge-guide').setAttribute('d',`M230 200L${230+dir*28} 140`);let arrow=$l('lab-stick-arrow'),cancel=phase>=2;arrow.setAttribute('d',`M230 200L${230+dx} ${200+dy}`);arrow.setAttribute('stroke',cancel?'#57e4a8':'#54d7f0');arrow.setAttribute('marker-end',cancel?'url(#lab-arrow-green)':'url(#lab-arrow)');arrow.setAttribute('opacity',Math.hypot(dx,dy)>3?'1':'0');$l('lab-jump-halo').setAttribute('opacity',(pos>.08&&pos<.17)||(pos>.34&&pos<.42)?'1':'0');$l('lab-stick-chip').textContent=Math.hypot(dx,dy)<3?labText('neutral'):`${Math.round(Math.atan2(dx,-dy)*180/Math.PI)}°`;$l('lab-phase-chip').textContent=String(phase+1).padStart(2,'0');
  if(phase!==lastPhase){lastPhase=phase;lessons.forEach((l,i)=>l.classList.toggle('active',i===phase));$l('lab-current').textContent=labText(['s1Title','s2Title','s3Title','s4Title'][phase])}
 }
