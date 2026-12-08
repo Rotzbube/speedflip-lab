@@ -1,33 +1,38 @@
 # Speedflip Lab
 
-A free, browser-based Rocket League speedflip trainer. Practice dodge angle, flip cancel timing and first jump using a controller. No BakkesMod, game launch or installation required.
+Master your Rocket League speedflips directly in your browser. No BakkesMod, no installation, no excuses.
 
-## Get started
-
-Open `index.html` in Chrome or Edge, connect your controller via USB or Bluetooth, and press a controller button. Select your jump, boost and throttle buttons if your layout differs from the defaults. Choose Free Practice or Kickoff mode. Try the demo to see a sample input sequence.
+[![Launch Speedflip Lab](https://img.shields.io/badge/PLAY_NOW-Speedflip_Lab-00C853?style=for-the-badge)](https://rotzbube.github.io/speedflip-lab/)
 
 ## Features
 
-- Live left-stick angle and target zones
-- Dodge angle, flip cancel, first jump timing and jump hold measurements
+- Live analog stick visualization
+- Dodge angle analysis
+- Flip cancel timing in milliseconds
+- First jump analysis
 - Free practice and kickoff modes
-- Adjustable training targets, button bindings and calibration
-- Input timeline, session statistics and CSV export
-- Ten languages, English by default; language preference stored locally
-- No backend, account, BakkesMod or Rocket League installation required
+- Customizable controller settings
+- Training statistics
+- Available in 10 languages
 
-Languages: English, Deutsch, Français, Español, Português (Brasil), Italiano, العربية, Nederlands, Polski, Türkçe.
+## Getting started
 
-## Host on GitHub Pages
+1. Open [Speedflip Lab](https://rotzbube.github.io/speedflip-lab/).
+2. Connect your controller.
+3. Start practicing!
 
-Upload `index.html` and `README.md` to the root of a public GitHub repository. In **Settings > Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save. No build step or dependencies are required.
+Rocket League does not need to be running.
 
-## Limitations
+## Offline version
 
-This independent project measures observed controller inputs via the browser Gamepad API, not actual in-game physics or exact game ticks. Training targets are adjustable guidelines, not official engine limits. Timing may vary by browser, hardware, and system load. Training data is processed locally. The CSV schema is intentionally stable and English across languages.
+Want to practice without an internet connection? Simply [download the HTML file](https://raw.githubusercontent.com/Rotzbube/speedflip-lab/main/index.html) (save it locally) and open it in your browser.
 
-Not affiliated with Psyonix or Epic Games.
+## Support the project
 
-## Support
+Enjoying Speedflip Lab? Consider supporting its development.
 
-If you find Speedflip Lab useful, you can support development on [Ko-fi](https://ko-fi.com/rotzbubedev).
+[![Ko-fi](https://img.shields.io/badge/Support_me_on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/rotzbubedev)
+
+---
+
+Speedflip Lab is an independent fan project and is not affiliated with Psyonix or Epic Games. Timing measurements are based on browser controller inputs and may differ from actual in-game measurements.
