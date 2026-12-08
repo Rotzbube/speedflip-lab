@@ -17,7 +17,7 @@ html[dir="rtl"] .lab-visual-note,html[dir="rtl"] .lab-controls,html[dir="rtl"] .
 @media(max-width:560px){html[dir="rtl"] .lab-hero-copy{padding:20px 18px 4px}html[dir="rtl"] .lab-hero-art{mask-image:none}}
 
 /* Web header: reserve a flexible title column and a stable controls column. */
-header .kicker[data-i18n="Input practice / v1.1.1"]{display:none}
+header .kicker[data-i18n="Input practice / v1.1.2"]{display:none}
 .lab-web-version bdi{unicode-bidi:isolate}
 header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);align-items:start;gap:12px 24px}
 header>div:first-child{min-width:0}

@@ -12,7 +12,7 @@ Master your Rocket League speedflips directly in your browser. No BakkesMod or g
 ## Features
 
 - Live analog stick visualization, dodge-angle analysis, flip-cancel timing and first-jump analysis
-- Free practice and kickoff modes, customizable bindings and settings
+- Free practice and continuous kickoff modes, customizable bindings and settings. Keep throttle or boost held between attempts; first-jump timing is scored only when a new start input is detected.
 - Session statistics, input timeline and CSV export
 - Web learning lab with an interactive Octane 3D blueprint and speedflip animation, synchronized controller visualization, manual playback, direction selection and scroll control
 - Trainer and learning lab available in all 10 languages
