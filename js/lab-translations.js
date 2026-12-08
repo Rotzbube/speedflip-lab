@@ -79,6 +79,7 @@ const LAB_STRINGS = {
     "assetLabel": "3D asset:",
     "assetShading": "geometry with custom blueprint shading.",
     "webVersionLabel": "Input practice",
+    "githubLink": "View on GitHub",
     "analyticsAvailability": "Analytics is enabled by default on the published website and is not loaded in offline copies."
   },
   "de": {
@@ -161,6 +162,7 @@ const LAB_STRINGS = {
     "assetLabel": "3D-Modell:",
     "assetShading": "Geometrie mit eigener Blaupausendarstellung.",
     "webVersionLabel": "Eingabetraining",
+    "githubLink": "Auf GitHub ansehen",
     "analyticsAvailability": "Die Besucherstatistik ist auf der veröffentlichten Website standardmäßig aktiviert. In der Offline-Version wird sie nicht geladen."
   },
   "fr": {
@@ -243,6 +245,7 @@ const LAB_STRINGS = {
     "assetLabel": "Modèle 3D :",
     "assetShading": "géométrie avec rendu technique personnalisé.",
     "webVersionLabel": "Entraînement",
+    "githubLink": "Voir sur GitHub",
     "analyticsAvailability": "Les statistiques sont activées par défaut sur le site publié et ne sont pas chargées dans les copies hors ligne."
   },
   "es": {
@@ -325,6 +328,7 @@ const LAB_STRINGS = {
     "assetLabel": "Modelo 3D:",
     "assetShading": "geometría con sombreado técnico personalizado.",
     "webVersionLabel": "Práctica",
+    "githubLink": "Ver en GitHub",
     "analyticsAvailability": "Las estadísticas están activadas por defecto en el sitio publicado y no se cargan en las copias sin conexión."
   },
   "pt-BR": {
@@ -407,6 +411,7 @@ const LAB_STRINGS = {
     "assetLabel": "Modelo 3D:",
     "assetShading": "geometria com sombreamento técnico personalizado.",
     "webVersionLabel": "Treino",
+    "githubLink": "Ver no GitHub",
     "analyticsAvailability": "As estatísticas são ativadas por padrão no site publicado e não são carregadas nas cópias offline."
   },
   "it": {
@@ -489,6 +494,7 @@ const LAB_STRINGS = {
     "assetLabel": "Modello 3D:",
     "assetShading": "geometria con ombreggiatura tecnica personalizzata.",
     "webVersionLabel": "Allenamento",
+    "githubLink": "Vedi su GitHub",
     "analyticsAvailability": "Le statistiche sono attive per impostazione predefinita sul sito pubblicato e non vengono caricate nelle copie offline."
   },
   "ar": {
@@ -571,6 +577,7 @@ const LAB_STRINGS = {
     "assetLabel": "النموذج ثلاثي الأبعاد:",
     "assetShading": "هندسة بتظليل مخطط مخصص.",
     "webVersionLabel": "تدريب الإدخال",
+    "githubLink": "عرض على GitHub",
     "analyticsAvailability": "تُفعّل إحصاءات الزيارات افتراضياً على الموقع المنشور، ولا تُحمّل في النسخ غير المتصلة بالإنترنت."
   },
   "nl": {
@@ -653,6 +660,7 @@ const LAB_STRINGS = {
     "assetLabel": "3D-model:",
     "assetShading": "geometrie met aangepaste blauwdrukweergave.",
     "webVersionLabel": "Inputtraining",
+    "githubLink": "Bekijk op GitHub",
     "analyticsAvailability": "De bezoekersstatistieken zijn standaard ingeschakeld op de gepubliceerde website en worden niet geladen in offline kopieën."
   },
   "pl": {
@@ -735,6 +743,7 @@ const LAB_STRINGS = {
     "assetLabel": "Model 3D:",
     "assetShading": "geometria z niestandardowym cieniowaniem technicznym.",
     "webVersionLabel": "Trening",
+    "githubLink": "Zobacz na GitHub",
     "analyticsAvailability": "Statystyki są domyślnie włączone na opublikowanej stronie i nie są ładowane w kopiach offline."
   },
   "tr": {
@@ -817,6 +826,7 @@ const LAB_STRINGS = {
     "assetLabel": "3B model:",
     "assetShading": "özel teknik çizim gölgelendirmeli geometri.",
     "webVersionLabel": "Girdi antrenmanı",
+    "githubLink": "GitHub’da görüntüle",
     "analyticsAvailability": "Ziyaret istatistikleri yayımlanan web sitesinde varsayılan olarak etkindir ve çevrimdışı kopyalarda yüklenmez."
   }
 };
