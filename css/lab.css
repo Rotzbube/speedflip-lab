@@ -39,3 +39,15 @@ header .lab-github-link{gap:7px;min-height:42px}
 header .lab-github-link svg{flex:none}
 header .lab-github-link span{min-width:0;overflow-wrap:anywhere}
 header .lab-github-link:focus-visible{outline:2px solid #54d7f0;outline-offset:3px}
+
+/* Legacy project notice (web only). */
+.lab-migration{display:flex;align-items:center;gap:16px;margin:0 0 24px;padding:18px 20px;border:1px solid #54d7f088;border-radius:14px;background:linear-gradient(120deg,#15364a,#142338);box-shadow:0 4px 20px #0002}
+.lab-migration-icon{display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;border-radius:10px;border:1px solid #54d7f055;background:#54d7f012;color:#54d7f0}
+.lab-migration-copy{flex:1;min-width:0}
+.lab-migration-copy h2{color:#f2f8ff;font-size:19px;line-height:1.3;margin:0 0 5px}
+.lab-migration-copy p{color:#bbd0e3;font-size:14px;line-height:1.55;overflow-wrap:anywhere}
+.lab-migration-link{flex-shrink:0;gap:9px;white-space:normal}
+.lab-migration-link svg{flex-shrink:0}
+.lab-migration-link:focus-visible{outline:2px solid #edf5ff;outline-offset:3px}
+html[dir="rtl"] .lab-migration-link svg{transform:scaleX(-1)}
+@media(max-width:760px){.lab-migration{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:start;padding:15px;gap:12px}.lab-migration-link{grid-column:1/-1;width:100%}}

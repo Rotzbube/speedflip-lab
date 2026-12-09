@@ -1,10 +1,19 @@
 # Speedflip Lab
 
+> [!IMPORTANT]
+> **Speedflip Lab has moved to RL Mechanics Lab!**
+>
+> This is the original, legacy Speedflip Lab repository. The project is now continued as **RL Mechanics Lab**, where you can find the Speedflip trainer alongside Wall Dash, Chain Dash, Half Flip and Wave Dash trainers. All future development will take place in the new repository.
+>
+> **[Open RL Mechanics Lab](https://rotzbube.github.io/rl-mechanics-trainer/)** · [New GitHub repository](https://github.com/Rotzbube/rl-mechanics-trainer)
+>
+> The original trainer remains available below.
+
 Master your Rocket League speedflips directly in your browser. No BakkesMod required, and no need to disable Easy Anti-Cheat (EAC). A game installation is not needed for standalone input practice.
 
 Speedflip Lab only reads controller inputs through the browser's Gamepad API. It does not access or modify Rocket League or inject code into the game. Being able to practice with EAC enabled was one of the main reasons for creating this passion project. This is not an official approval by Epic Games or Psyonix.
 
-[![Launch Speedflip Lab](https://img.shields.io/badge/PLAY_NOW-Speedflip_Lab-00C853?style=for-the-badge)](https://rotzbube.github.io/speedflip-lab/)
+[![Launch the original Speedflip Lab](https://img.shields.io/badge/LEGACY-Speedflip_Lab-65758B?style=for-the-badge)](https://rotzbube.github.io/speedflip-lab/)
 
 ## Train on a second monitor or on its own
 

@@ -1,5 +1,8 @@
 const LAB_STRINGS = {
   "en": {
+    "migrationTitle": "Speedflip Lab has moved!",
+    "migrationBody": "This is the original Speedflip Lab. Development continues in RL Mechanics Lab, with the Speedflip trainer and four additional mechanics trainers. You can still use the original trainer below.",
+    "migrationButton": "Open RL Mechanics Lab",
     "heroTitle": "Master the speedflip.",
     "heroLead": "A free Rocket League speed flip trainer for your second monitor or standalone controller practice. No BakkesMod. No game installation required for input practice. No need to disable Easy Anti-Cheat (EAC).",
     "eacQuestion": "Do I need to disable Easy Anti-Cheat (EAC)?",
@@ -83,6 +86,9 @@ const LAB_STRINGS = {
     "analyticsAvailability": "Analytics is enabled by default on the published website and is not loaded in offline copies."
   },
   "de": {
+    "migrationTitle": "Speedflip Lab ist umgezogen!",
+    "migrationBody": "Dies ist die ursprüngliche Version von Speedflip Lab. Das Projekt wird als RL Mechanics Lab mit dem Speedflip-Trainer und vier weiteren Mechanik-Trainern fortgeführt. Den ursprünglichen Trainer kannst du unten weiterhin nutzen.",
+    "migrationButton": "RL Mechanics Lab öffnen",
     "heroTitle": "Meistere den Speedflip.",
     "heroLead": "Ein kostenloser Rocket-League-Speedflip-Trainer für deinen zweiten Monitor oder eigenständiges Controller-Training. Kein BakkesMod. Für das Eingabetraining ist keine Spielinstallation nötig. Easy Anti-Cheat (EAC) muss nicht deaktiviert werden.",
     "eacQuestion": "Muss ich Easy Anti-Cheat (EAC) deaktivieren?",
@@ -166,6 +172,9 @@ const LAB_STRINGS = {
     "analyticsAvailability": "Die Besucherstatistik ist auf der veröffentlichten Website standardmäßig aktiviert. In der Offline-Version wird sie nicht geladen."
   },
   "fr": {
+    "migrationTitle": "Speedflip Lab a déménagé !",
+    "migrationBody": "Voici la version originale de Speedflip Lab. Le développement se poursuit dans RL Mechanics Lab, avec le trainer de speedflip et quatre autres outils d’entraînement aux mécaniques. Tu peux toujours utiliser le trainer original ci-dessous.",
+    "migrationButton": "Ouvrir RL Mechanics Lab",
     "heroTitle": "Maîtrise le speedflip.",
     "heroLead": "Un entraîneur gratuit de speedflip Rocket League pour ton deuxième écran ou pour t’entraîner à la manette sans le jeu. Aucun BakkesMod ni installation du jeu nécessaire. Il est inutile de désactiver Easy Anti-Cheat (EAC).",
     "eacQuestion": "Dois-je désactiver Easy Anti-Cheat (EAC) ?",
@@ -249,6 +258,9 @@ const LAB_STRINGS = {
     "analyticsAvailability": "Les statistiques sont activées par défaut sur le site publié et ne sont pas chargées dans les copies hors ligne."
   },
   "es": {
+    "migrationTitle": "¡Speedflip Lab se ha mudado!",
+    "migrationBody": "Esta es la versión original de Speedflip Lab. El desarrollo continúa en RL Mechanics Lab, con el entrenador de speedflip y otros cuatro entrenadores de mecánicas. Puedes seguir usando el entrenador original más abajo.",
+    "migrationButton": "Abrir RL Mechanics Lab",
     "heroTitle": "Domina el speedflip.",
     "heroLead": "Entrenador gratuito de speedflip de Rocket League para tu segundo monitor o para practicar con mando sin el juego. No requiere BakkesMod ni instalar el juego. No hace falta desactivar Easy Anti-Cheat (EAC).",
     "eacQuestion": "¿Tengo que desactivar Easy Anti-Cheat (EAC)?",
@@ -332,6 +344,9 @@ const LAB_STRINGS = {
     "analyticsAvailability": "Las estadísticas están activadas por defecto en el sitio publicado y no se cargan en las copias sin conexión."
   },
   "pt-BR": {
+    "migrationTitle": "O Speedflip Lab mudou de endereço!",
+    "migrationBody": "Esta é a versão original do Speedflip Lab. O desenvolvimento continua no RL Mechanics Lab, com o treinador de speedflip e outros quatro treinadores de mecânicas. Você ainda pode usar o treinador original abaixo.",
+    "migrationButton": "Abrir RL Mechanics Lab",
     "heroTitle": "Domine o speedflip.",
     "heroLead": "Treinador gratuito de speedflip do Rocket League para seu segundo monitor ou treino independente com controle. Sem BakkesMod e sem precisar instalar o jogo. Não é necessário desativar o Easy Anti-Cheat (EAC).",
     "eacQuestion": "Preciso desativar o Easy Anti-Cheat (EAC)?",
@@ -415,6 +430,9 @@ const LAB_STRINGS = {
     "analyticsAvailability": "As estatísticas são ativadas por padrão no site publicado e não são carregadas nas cópias offline."
   },
   "it": {
+    "migrationTitle": "Speedflip Lab si è trasferito!",
+    "migrationBody": "Questa è la versione originale di Speedflip Lab. Lo sviluppo continua in RL Mechanics Lab, con il trainer per lo speedflip e altri quattro trainer per le meccaniche. Puoi ancora usare il trainer originale qui sotto.",
+    "migrationButton": "Apri RL Mechanics Lab",
     "heroTitle": "Padroneggia lo speedflip.",
     "heroLead": "Allenatore gratuito di speedflip per Rocket League, sul secondo monitor o per esercitarti con il controller senza il gioco. Non servono BakkesMod né il gioco installato. Non è necessario disattivare Easy Anti-Cheat (EAC).",
     "eacQuestion": "Devo disattivare Easy Anti-Cheat (EAC)?",
@@ -498,6 +516,9 @@ const LAB_STRINGS = {
     "analyticsAvailability": "Le statistiche sono attive per impostazione predefinita sul sito pubblicato e non vengono caricate nelle copie offline."
   },
   "ar": {
+    "migrationTitle": "انتقل Speedflip Lab إلى موقع جديد!",
+    "migrationBody": "هذه هي النسخة الأصلية من Speedflip Lab. يستمر تطوير المشروع في RL Mechanics Lab، الذي يضم مدرب Speedflip وأربع أدوات تدريب على مهارات أخرى. لا يزال بإمكانك استخدام المدرب الأصلي أدناه.",
+    "migrationButton": "افتح RL Mechanics Lab",
     "heroTitle": "أتقن حركة سبيد فليب.",
     "heroLead": "مدرب مجاني لحركة سبيد فليب في روكيت ليغ على شاشتك الثانية أو للتدريب المستقل بوحدة التحكم. لا تحتاج إلى BakkesMod أو تثبيت اللعبة للتدرب على الإدخال. لا حاجة إلى تعطيل Easy Anti-Cheat (EAC).",
     "eacQuestion": "هل أحتاج إلى تعطيل Easy Anti-Cheat (EAC)؟",
@@ -581,6 +602,9 @@ const LAB_STRINGS = {
     "analyticsAvailability": "تُفعّل إحصاءات الزيارات افتراضياً على الموقع المنشور، ولا تُحمّل في النسخ غير المتصلة بالإنترنت."
   },
   "nl": {
+    "migrationTitle": "Speedflip Lab is verhuisd!",
+    "migrationBody": "Dit is de oorspronkelijke versie van Speedflip Lab. De ontwikkeling gaat verder in RL Mechanics Lab, met de speedfliptrainer en vier andere mechanicatrainers. Je kunt de oorspronkelijke trainer hieronder nog steeds gebruiken.",
+    "migrationButton": "Open RL Mechanics Lab",
     "heroTitle": "Beheers de speedflip.",
     "heroLead": "Gratis Rocket League-speedfliptrainer voor je tweede scherm of zelfstandig oefenen met een controller. Geen BakkesMod of game-installatie nodig. Je hoeft Easy Anti-Cheat (EAC) niet uit te schakelen.",
     "eacQuestion": "Moet ik Easy Anti-Cheat (EAC) uitschakelen?",
@@ -664,6 +688,9 @@ const LAB_STRINGS = {
     "analyticsAvailability": "De bezoekersstatistieken zijn standaard ingeschakeld op de gepubliceerde website en worden niet geladen in offline kopieën."
   },
   "pl": {
+    "migrationTitle": "Speedflip Lab przeniósł się!",
+    "migrationBody": "To oryginalna wersja Speedflip Lab. Projekt jest dalej rozwijany jako RL Mechanics Lab, z trenerem speedflipa i czterema dodatkowymi trenerami mechanik. Nadal możesz korzystać z oryginalnego trenera poniżej.",
+    "migrationButton": "Otwórz RL Mechanics Lab",
     "heroTitle": "Opanuj speedflip.",
     "heroLead": "Darmowy trener speedflipa w Rocket League na drugi monitor lub do samodzielnych ćwiczeń z kontrolerem. Nie wymaga BakkesMod ani instalacji gry. Nie trzeba wyłączać Easy Anti-Cheat (EAC).",
     "eacQuestion": "Czy muszę wyłączyć Easy Anti-Cheat (EAC)?",
@@ -747,6 +774,9 @@ const LAB_STRINGS = {
     "analyticsAvailability": "Statystyki są domyślnie włączone na opublikowanej stronie i nie są ładowane w kopiach offline."
   },
   "tr": {
+    "migrationTitle": "Speedflip Lab taşındı!",
+    "migrationBody": "Bu, Speedflip Lab’in orijinal sürümüdür. Geliştirme, speedflip antrenörü ve dört ek mekanik antrenörü içeren RL Mechanics Lab’de devam ediyor. Aşağıdaki orijinal antrenörü kullanmaya devam edebilirsin.",
+    "migrationButton": "RL Mechanics Lab’i aç",
     "heroTitle": "Speedflip hareketinde ustalaş.",
     "heroLead": "İkinci monitörün veya bağımsız kontrolcü antrenmanı için ücretsiz Rocket League speedflip eğitmeni. BakkesMod veya oyun kurulumu gerekmez. Easy Anti-Cheat (EAC) özelliğini devre dışı bırakmak gerekmez.",
     "eacQuestion": "Easy Anti-Cheat (EAC) özelliğini devre dışı bırakmam gerekiyor mu?",
